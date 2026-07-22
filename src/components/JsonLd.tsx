@@ -1,4 +1,4 @@
-import { menu } from "@/lib/menu";
+import type { Menu } from "@/lib/menu";
 import { site } from "@/data/site";
 
 /** Serialize a schema.org object into a JSON-LD script tag. */
@@ -39,7 +39,7 @@ export function restaurantJsonLd(): Record<string, unknown> {
 }
 
 /** Full Menu schema for the /menu page. Items with unknown prices omit `offers`. */
-export function menuJsonLd(): Record<string, unknown> {
+export function menuJsonLd(menu: Menu): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "Menu",

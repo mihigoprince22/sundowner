@@ -6,7 +6,6 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { SunMark, Wordmark } from "@/components/ui/SunMark";
 import { en } from "@/lib/i18n/en";
-import { whatsappLink, whatsappMessages } from "@/data/site";
 
 const links = [
   { href: "/menu", label: en.nav.menu },
@@ -56,13 +55,7 @@ export function Header() {
           <Button href="/menu" variant="outline" size="md">
             {en.cta.order}
           </Button>
-          <Button
-            href={whatsappLink(whatsappMessages.reserve)}
-            variant="gold"
-            size="md"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <Button href="/reservations" variant="gold" size="md">
             {en.cta.reserve}
           </Button>
         </div>
@@ -118,13 +111,7 @@ export function Header() {
             <Button href="/menu" variant="outline" className="flex-1">
               {en.cta.order}
             </Button>
-            <Button
-              href={whatsappLink(whatsappMessages.reserve)}
-              variant="gold"
-              className="flex-1"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <Button href="/reservations" variant="gold" className="flex-1">
               {en.cta.reserve}
             </Button>
           </div>

@@ -4,12 +4,17 @@ import { Button } from "@/components/ui/Button";
 import { Card, CardBody, CardTitle } from "@/components/ui/Card";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Tag } from "@/components/ui/Tag";
-import { events } from "@/data/events";
-import { formatRwf, signatureItems } from "@/lib/menu";
+import { getEvents, getSignatureItems } from "@/lib/data";
+import { formatRwf } from "@/lib/menu";
 import { en } from "@/lib/i18n/en";
 import { site, whatsappLink, whatsappMessages } from "@/data/site";
 
-export default function HomePage() {
+export default async function HomePage() {
+  const [signatureItems, events] = await Promise.all([
+    getSignatureItems(),
+    getEvents(),
+  ]);
+
   return (
     <>
       {/* HERO */}
@@ -40,13 +45,7 @@ export default function HomePage() {
             <Button href="/menu" variant="gold" size="lg">
               {en.cta.seeMenu}
             </Button>
-            <Button
-              href={whatsappLink(whatsappMessages.reserve)}
-              variant="ember"
-              size="lg"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <Button href="/reservations" variant="ember" size="lg">
               {en.cta.reserve}
             </Button>
             <Button href={`tel:${site.phone}`} variant="outline" size="lg">

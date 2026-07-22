@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { MenuRow } from "@/components/ui/MenuRow";
-import { menu, type MenuCategory, type MenuItem } from "@/lib/menu";
+import type { Menu, MenuCategory, MenuItem } from "@/lib/menu";
 import { en } from "@/lib/i18n/en";
 
 type SectionFilter = "all" | "food" | "drinks";
@@ -25,7 +25,7 @@ function matchesQuery(item: MenuItem, q: string): boolean {
  * pill nav jumps between categories and highlights the one in view.
  * Built to stay fast on mid-range Android — one small JSON payload, no images.
  */
-export function MenuBrowser() {
+export function MenuBrowser({ menu }: { menu: Menu }) {
   const [section, setSection] = useState<SectionFilter>("all");
   const [signaturesOnly, setSignaturesOnly] = useState(false);
   const [query, setQuery] = useState("");
@@ -46,7 +46,7 @@ export function MenuBrowser() {
         ),
       }))
       .filter((c) => c.items.length > 0);
-  }, [section, signaturesOnly, q]);
+  }, [menu, section, signaturesOnly, q]);
 
   const totalItems = useMemo(
     () => categories.reduce((n, c) => n + c.items.length, 0),

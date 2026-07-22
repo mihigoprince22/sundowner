@@ -78,18 +78,12 @@ export default function ContactPage() {
           <Card>
             <CardTitle>Reservations</CardTitle>
             <CardBody>
-              Table for two or the whole crew — message us with your name, date,
-              time and party size and we&apos;ll confirm right back. Online
-              booking is coming soon.
+              Table for two or the whole crew — send us the date, time and party
+              size and we&apos;ll confirm right back.
             </CardBody>
             <div className="mt-5">
-              <Button
-                href={whatsappLink(whatsappMessages.reserve)}
-                variant="gold"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Reserve via WhatsApp
+              <Button href="/reservations" variant="gold">
+                Reserve a table
               </Button>
             </div>
           </Card>

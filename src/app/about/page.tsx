@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Card, CardBody, CardTitle } from "@/components/ui/Card";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
-import { site, whatsappLink, whatsappMessages } from "@/data/site";
+import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Our Story",
@@ -100,13 +100,7 @@ export default function AboutPage() {
           <Button href="/menu" variant="gold" size="lg">
             See the menu
           </Button>
-          <Button
-            href={whatsappLink(whatsappMessages.reserve)}
-            variant="ember"
-            size="lg"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <Button href="/reservations" variant="ember" size="lg">
             Reserve a table
           </Button>
         </div>

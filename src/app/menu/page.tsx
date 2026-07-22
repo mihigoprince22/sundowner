@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { JsonLd, menuJsonLd } from "@/components/JsonLd";
 import { MenuBrowser } from "@/components/MenuBrowser";
+import { getMenu } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Menu — Nyama Choma, Grill, Bar",
@@ -9,7 +10,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/menu" },
 };
 
-export default function MenuPage() {
+export default async function MenuPage() {
+  const menu = await getMenu();
   return (
     <div className="px-5 pb-24">
       <header className="hero-glow -mx-5 border-b border-line px-5 pb-10 pt-16 text-center">
@@ -25,8 +27,8 @@ export default function MenuPage() {
         </p>
       </header>
 
-      <MenuBrowser />
-      <JsonLd data={menuJsonLd()} />
+      <MenuBrowser menu={menu} />
+      <JsonLd data={menuJsonLd(menu)} />
     </div>
   );
 }

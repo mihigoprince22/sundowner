@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Card, CardBody, CardTitle } from "@/components/ui/Card";
 import { JsonLd } from "@/components/JsonLd";
-import { events } from "@/data/events";
+import { getEvents } from "@/lib/data";
 import { site, whatsappLink, whatsappMessages } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -35,7 +35,9 @@ function eventsJsonLd(): Record<string, unknown> {
   };
 }
 
-export default function EventsPage() {
+export default async function EventsPage() {
+  const events = await getEvents();
+
   return (
     <div className="pb-24">
       <header className="hero-glow border-b border-line px-5 pb-14 pt-16 text-center">
