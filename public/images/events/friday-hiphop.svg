@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Placeholder image: Friday Hip-Hop Night">
+  <defs>
+    <linearGradient id="bg-friday-hiphop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1614"/>
+      <stop offset="1" stop-color="#120F0E"/>
+    </linearGradient>
+    <radialGradient id="sun-friday-hiphop" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D9622B"/>
+      <stop offset="0.6" stop-color="#4E2F52"/>
+      <stop offset="1" stop-color="#4E2F52" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-friday-hiphop)"/>
+  <circle cx="400" cy="351" r="144" fill="url(#sun-friday-hiphop)" opacity="0.85"/>
+  <line x1="144" y1="369" x2="656" y2="369" stroke="#F5ECDD" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <line x1="224.00000000000003" y1="396" x2="576" y2="396" stroke="#F5ECDD" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <text x="400" y="72" text-anchor="middle" fill="#F5ECDD" font-family="Georgia, serif" font-size="25" font-style="italic" opacity="0.9">Friday Hip-Hop Night</text>
+  <text x="400" y="99" text-anchor="middle" fill="#8B8177" font-family="Arial, sans-serif" font-size="14" letter-spacing="3" opacity="0.9">REAL PHOTO COMING SOON</text>
+</svg>

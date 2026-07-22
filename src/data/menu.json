@@ -1,0 +1,552 @@
+{
+  "currency": "RWF",
+  "sourceNote": "Transcribed from Sundowner's official printed menu (Sundowner-Menu.html). Items or prices marked as placeholders (priceRwf: null) were obscured by glare in the source photos — confirm and edit before final launch.",
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Starter",
+      "section": "food",
+      "caption": null,
+      "items": [
+        { "id": "mushroom-soup", "name": "Mushroom Soup", "description": null, "priceRwf": 5000, "tags": ["veg"], "isAvailable": true },
+        { "id": "chicken-soup", "name": "Chicken Soup", "description": null, "priceRwf": 6500, "tags": [], "isAvailable": true },
+        { "id": "vegetable-soup", "name": "Vegetable Soup", "description": null, "priceRwf": 5000, "tags": ["veg"], "isAvailable": true },
+        { "id": "fish-soup", "name": "Fish Soup", "description": null, "priceRwf": 6500, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "salads",
+      "name": "Salad",
+      "section": "food",
+      "caption": null,
+      "items": [
+        { "id": "avocado-vinaigrette", "name": "Avocado with Vinaigrette", "description": "Avocado fan on a bed of fresh lettuce tossed with vinaigrette dressing.", "priceRwf": 5000, "tags": ["veg"], "isAvailable": true },
+        { "id": "garden-salad", "name": "Garden Salad", "description": "Fresh mix of tossed greens in dressing of choice.", "priceRwf": 6000, "tags": ["veg"], "isAvailable": true },
+        { "id": "caesar-salad", "name": "Caesar Salad", "description": "Green salad mixed with sautéed chicken, green pepper, cucumber, onions & croutons.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "chef-salad", "name": "Chef Salad", "description": "Sautéed chicken with a colorful mix of greens and boiled egg in a light dressing.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "tuna-salad", "name": "Tuna Salad", "description": "Lettuce, tuna, boiled eggs, avocado, cucumber, tomato, onions and vinaigrette dressing.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "vegetable-pasta-salad", "name": "Vegetable Pasta Salad", "description": "Penne pasta salad tossed with a light dressing and a mixture of julienne vegetables.", "priceRwf": 6000, "tags": ["veg"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "bites",
+      "name": "Bites",
+      "section": "food",
+      "caption": "All bites are served with chips and a salad.",
+      "items": [
+        { "id": "chicken-wings-chips", "name": "Chicken Wings & Chips", "description": null, "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "chili-beef-chicken-chips-cheese", "name": "Chili Beef/Chicken with Chips & Cheese", "description": null, "priceRwf": 7000, "tags": ["spicy"], "isAvailable": true },
+        { "id": "meatball-chips", "name": "Meatball served with Chips", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "fish-finger-chips", "name": "Fish Finger & Chips", "description": null, "priceRwf": 9000, "tags": [], "isAvailable": true },
+        { "id": "fried-sambazi", "name": "Fried Sambazi", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "sharing-platter", "name": "Sharing Platter", "description": "Fish fingers, chicken wings, BBQ chicken & goat arm.", "priceRwf": 40000, "tags": ["signature"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "main-course",
+      "name": "Main Course",
+      "section": "food",
+      "caption": null,
+      "items": [
+        { "id": "buffalo-wings-chips", "name": "Buffalo Chicken Wings & Chips", "description": null, "priceRwf": 10000, "tags": ["spicy"], "isAvailable": true },
+        { "id": "fish-filet", "name": "Fish Filet", "description": "Captain fish fillet with mushroom sauce, served with chips, rice or potatoes.", "priceRwf": 12000, "tags": [], "isAvailable": true },
+        { "id": "fried-chicken-breast", "name": "Fried Chicken Breast", "description": "Marinated roasted chicken breast with curry sauce, served with chips and rice.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "chicken-stroganoff", "name": "Chicken Stroganoff", "description": "Classic stroganoff chicken/beef mushroom served with rice and vegetables.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "beef-chicken-sizzling", "name": "Beef/Chicken Sizzling", "description": "Pan-fried marinated chicken/beef strips over chicken gravy, vegetables and Chinese rice on a hot platter.", "priceRwf": 12000, "tags": [], "isAvailable": true },
+        { "id": "chicken-masala", "name": "Chicken Masala", "description": "Boneless chicken cubes in masala sauce, served with rice or chapatti and vegetables.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "cordon-bleu", "name": "Chicken/Beef Cordon Bleu", "description": "Deep-fried chicken/beef filet wrapped around sliced cheese and ham, with mashed potatoes and seasoned vegetables.", "priceRwf": 15000, "tags": [], "isAvailable": true },
+        { "id": "beef-steak", "name": "Beef Steak", "description": "Beef filet with mushroom or red wine sauce and a side of chips/rice.", "priceRwf": 12000, "tags": [], "isAvailable": true },
+        { "id": "stew", "name": "Beef/Goat/Chicken Stew", "description": "Boiled beef/goat/chicken fried with onions, green pepper, black pepper & masala, with chips or rice.", "priceRwf": 9000, "tags": [], "isAvailable": true },
+        { "id": "chicken-biryani", "name": "Chicken Biryani", "description": "Rice with seasoned chicken cubes in turmeric, garlic, ginger, garam masala and chili powder.", "priceRwf": 9000, "tags": [], "isAvailable": true },
+        { "id": "chicken-leg", "name": "Chicken Leg", "description": "Marinated fried chicken leg, served with chips, rice or vegetables.", "priceRwf": null, "tags": [], "isAvailable": true },
+        { "id": "chicken-curry", "name": "Chicken Curry", "description": "Boneless chicken in creamy curry sauce, served with rice or fries and chapati.", "priceRwf": null, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "burgers-sandwiches",
+      "name": "Burger & Sandwich",
+      "section": "food",
+      "caption": "Served with chips.",
+      "items": [
+        { "id": "cheese-burger", "name": "Beef/Chicken Cheese Burger", "description": null, "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "cheese-burger-ham", "name": "Beef/Chicken Cheese Burger with Extra Ham", "description": null, "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "veg-cheese-burger", "name": "Vegetarian Cheese Burger", "description": null, "priceRwf": 6000, "tags": ["veg"], "isAvailable": true },
+        { "id": "tuna-chicken-ham-sandwich", "name": "Tuna/Chicken/Ham Cheese Sandwich", "description": null, "priceRwf": 7000, "tags": [], "isAvailable": true },
+        { "id": "veg-cheese-sandwich", "name": "Vegetable Cheese Sandwich", "description": null, "priceRwf": 5000, "tags": ["veg"], "isAvailable": true },
+        { "id": "beef-cheese-sandwich", "name": "Beef and Cheese Sandwich", "description": null, "priceRwf": 7000, "tags": [], "isAvailable": true },
+        { "id": "beef-chicken-wrap", "name": "Beef/Chicken Wrap", "description": null, "priceRwf": 9000, "tags": [], "isAvailable": true },
+        { "id": "special-omelette", "name": "Special Omelette", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "spanish-omelette", "name": "Spanish Omelette", "description": null, "priceRwf": 4000, "tags": ["veg"], "isAvailable": true },
+        { "id": "plain-omelette", "name": "Plain Omelette", "description": null, "priceRwf": 4000, "tags": ["veg"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "Sides",
+      "section": "food",
+      "caption": null,
+      "items": [
+        { "id": "chips", "name": "Chips", "description": null, "priceRwf": 3000, "tags": ["veg"], "isAvailable": true },
+        { "id": "banana-chips", "name": "Banana Chips", "description": null, "priceRwf": 3000, "tags": ["veg"], "isAvailable": true },
+        { "id": "kaunga", "name": "Kaunga / Cornmeal", "description": null, "priceRwf": 2000, "tags": ["veg"], "isAvailable": true },
+        { "id": "fried-kaunga", "name": "Fried Kaunga", "description": null, "priceRwf": 3000, "tags": ["veg"], "isAvailable": true },
+        { "id": "roasted-potatoes", "name": "Roasted Potatoes", "description": null, "priceRwf": 1500, "tags": ["veg"], "isAvailable": true },
+        { "id": "roasted-fried-banana", "name": "Roasted / Fried Banana", "description": null, "priceRwf": 1000, "tags": ["veg"], "isAvailable": true },
+        { "id": "chinese-rice", "name": "Chinese Rice", "description": null, "priceRwf": 3000, "tags": ["veg"], "isAvailable": true },
+        { "id": "ugali", "name": "Ugali (Ubugali)", "description": null, "priceRwf": 2000, "tags": ["veg"], "isAvailable": true },
+        { "id": "sukuma-wiki", "name": "Sukuma Wiki", "description": null, "priceRwf": 2000, "tags": ["veg"], "isAvailable": true },
+        { "id": "special-sukuma-wiki", "name": "Special Sukuma Wiki", "description": null, "priceRwf": 3000, "tags": ["veg"], "isAvailable": true },
+        { "id": "mixed-vegetables", "name": "Mixed Vegetables", "description": null, "priceRwf": 4000, "tags": ["veg"], "isAvailable": true },
+        { "id": "dodo-spinach", "name": "Dodo / Spinach", "description": null, "priceRwf": 4000, "tags": ["veg"], "isAvailable": true },
+        { "id": "pomme-saute", "name": "Pomme Sauté (with garlic)", "description": null, "priceRwf": 3500, "tags": ["veg"], "isAvailable": true },
+        { "id": "mashed-potatoes", "name": "Mashed Potatoes", "description": null, "priceRwf": 3500, "tags": ["veg"], "isAvailable": true },
+        { "id": "steamed-rice", "name": "Steamed Rice", "description": null, "priceRwf": 2000, "tags": ["veg"], "isAvailable": true },
+        { "id": "tomato-sauce", "name": "Tomato Sauce", "description": null, "priceRwf": 2000, "tags": ["veg"], "isAvailable": true },
+        { "id": "mushroom-sauce", "name": "Mushroom Sauce", "description": null, "priceRwf": 3000, "tags": ["veg"], "isAvailable": true },
+        { "id": "plantain-imizuzu", "name": "Plantain / Imizuzu", "description": null, "priceRwf": 4000, "tags": ["veg"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "specialties",
+      "name": "Sundowner Specialties",
+      "section": "food",
+      "caption": "Straight off the grill — the reason Kigali knows the name.",
+      "items": [
+        { "id": "grilled-whole-chicken", "name": "Grilled Whole Chicken", "description": null, "priceRwf": 20000, "tags": ["signature"], "isAvailable": true },
+        { "id": "grilled-half-chicken", "name": "Grilled Half Chicken", "description": null, "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "grilled-tilapia", "name": "Grilled Whole Tilapia Fish", "description": null, "priceRwf": 20000, "tags": ["signature"], "isAvailable": true },
+        { "id": "nyama-choma-leg", "name": "Nyama Choma Leg", "description": null, "priceRwf": 15000, "tags": ["signature"], "isAvailable": true },
+        { "id": "nyama-choma-ribs-half", "name": "Nyama Choma Ribs (Half)", "description": null, "priceRwf": 11000, "tags": ["signature"], "isAvailable": true },
+        { "id": "nyama-choma-arm", "name": "Nyama Choma Arm", "description": null, "priceRwf": 8000, "tags": ["signature"], "isAvailable": true },
+        { "id": "fried-chicken", "name": "Fried Chicken", "description": null, "priceRwf": 22000, "tags": [], "isAvailable": true },
+        { "id": "fried-goat-leg", "name": "Fried Goat Leg", "description": null, "priceRwf": 20000, "tags": [], "isAvailable": true },
+        { "id": "fried-goat-arm", "name": "Fried Goat Arm", "description": null, "priceRwf": 15000, "tags": [], "isAvailable": true },
+        { "id": "fried-goat-ribs", "name": "Fried Goat Ribs", "description": null, "priceRwf": 25000, "tags": ["signature"], "isAvailable": true },
+        { "id": "full-goat", "name": "Full Goat", "description": "The whole celebration. Bring the crew.", "priceRwf": 80000, "tags": ["signature"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "brochettes",
+      "name": "Brochette",
+      "section": "food",
+      "caption": null,
+      "items": [
+        { "id": "chicken-brochette", "name": "Chicken Brochette", "description": null, "priceRwf": 4000, "tags": [], "isAvailable": true },
+        { "id": "fish-brochette", "name": "Fish Brochette", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "beef-brochette", "name": "Beef Brochette", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "goat-brochette", "name": "Goat Brochette / Zingalo", "description": null, "priceRwf": 2500, "tags": ["signature"], "isAvailable": true },
+        { "id": "sausage-brochette", "name": "Sausage Brochette", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "liver-kidney-brochette", "name": "Liver & Kidney Brochette", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "section": "food",
+      "caption": "Several pizza prices were obscured in the source menu — those are marked as to-confirm.",
+      "items": [
+        { "id": "margherita", "name": "Margherita", "description": "Oregano, olive, cheese and basil.", "priceRwf": 6000, "tags": ["veg"], "isAvailable": true },
+        { "id": "vegetable-pizza", "name": "Vegetable Pizza", "description": "Green pepper, carrots, onions, oregano, cheese and mushroom.", "priceRwf": null, "tags": ["veg"], "isAvailable": true },
+        { "id": "chicken-beef-pizza", "name": "Chicken/Beef Pizza", "description": "Oregano, green pepper, onion, chicken, cheese.", "priceRwf": null, "tags": [], "isAvailable": true },
+        { "id": "ham-sausage-salami-pizza", "name": "Ham/Sausage/Salami Pizza", "description": null, "priceRwf": 9000, "tags": [], "isAvailable": true },
+        { "id": "four-seasons", "name": "Four Seasons", "description": "Tomato sauce, ham, mushroom, chicken, onion, herb, cheese.", "priceRwf": null, "tags": [], "isAvailable": true },
+        { "id": "mafiozza", "name": "Mafiozza Pizza", "description": "Tomato sauce, mushroom, ham, eggs, oregano, cheese.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "gourmand", "name": "Gourmand Pizza", "description": "Tomato sauce, sausage, onions, salami, smoked bacon, ham, oregano, cheese.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "hawaii", "name": "Hawaii Pizza", "description": "Tomato sauce, pineapple, ham, herbs, onions, cheese, oregano.", "priceRwf": null, "tags": [], "isAvailable": true },
+        { "id": "make-your-own", "name": "Make Your OWN Pizza", "description": "Choose a maximum of 3 toppings from this menu (apart from cheese).", "priceRwf": 12000, "tags": [], "isAvailable": true },
+        { "id": "cheese-pizza", "name": "Cheese Pizza", "description": null, "priceRwf": null, "tags": ["veg"], "isAvailable": true },
+        { "id": "pizza-takeaway-box", "name": "Pizza Takeaway Box", "description": null, "priceRwf": null, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "section": "food",
+      "caption": null,
+      "items": [
+        { "id": "spaghetti-bolognaise", "name": "Spaghetti Bolognaise", "description": null, "priceRwf": null, "tags": [], "isAvailable": true },
+        { "id": "carbonara", "name": "Carbonara", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "napolitano", "name": "Napolitano", "description": null, "priceRwf": 7000, "tags": ["veg"], "isAvailable": true },
+        { "id": "chicken-penne", "name": "Chicken Penne Pasta", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "cream-mushroom-pasta", "name": "Cream Mushroom Sauce Pasta", "description": null, "priceRwf": 8000, "tags": ["veg"], "isAvailable": true },
+        { "id": "ham-cheese-pasta", "name": "Ham and Cheese Pasta", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "lasagna", "name": "Beef/Chicken Lasagna", "description": null, "priceRwf": 12000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "special-boiled",
+      "name": "Special Boiled",
+      "section": "food",
+      "caption": "Cooked with mixed garden vegetables, potatoes, matoke or both.",
+      "items": [
+        { "id": "boiled-whole-chicken", "name": "Whole Chicken", "description": null, "priceRwf": 30000, "tags": [], "isAvailable": true },
+        { "id": "boiled-half-chicken", "name": "Half Chicken", "description": null, "priceRwf": 15000, "tags": [], "isAvailable": true },
+        { "id": "boiled-goat-legs", "name": "Goat Legs", "description": null, "priceRwf": 20000, "tags": [], "isAvailable": true },
+        { "id": "boiled-goat-arm", "name": "Goat Arm", "description": null, "priceRwf": 15000, "tags": [], "isAvailable": true },
+        { "id": "boiled-beef", "name": "Boiled Beef", "description": null, "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "zingalo-gatogo", "name": "Zingalo Gatogo", "description": "If you want it cooked with fresh green chili, tell the waiter.", "priceRwf": 7000, "tags": [], "isAvailable": true },
+        { "id": "agatogo-no-meat", "name": "Agatogo without Meat", "description": null, "priceRwf": 6000, "tags": ["veg"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "section": "food",
+      "caption": null,
+      "items": [
+        { "id": "fruit-platter", "name": "Fruit Platter", "description": "Assorted seasonal fruit cuts.", "priceRwf": 7000, "tags": ["veg"], "isAvailable": true },
+        { "id": "fruit-salad", "name": "Fruit Salad", "description": "Combination of seasonal fruit cut in cubes and slices.", "priceRwf": 5000, "tags": ["veg"], "isAvailable": true },
+        { "id": "crepe-suzette", "name": "Crêpe Suzette", "description": null, "priceRwf": 5000, "tags": ["veg"], "isAvailable": true },
+        { "id": "crepe-flambee", "name": "Crêpe Flambée", "description": null, "priceRwf": 6000, "tags": ["veg"], "isAvailable": true },
+        { "id": "banane-flambee", "name": "Banane Flambée", "description": null, "priceRwf": 7000, "tags": ["veg"], "isAvailable": true },
+        { "id": "trio-ice-cream", "name": "Trio Ice Cream", "description": "Three choices of ice cream: chocolate, strawberry and vanilla.", "priceRwf": 6000, "tags": ["veg"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "buffet",
+      "name": "Sundowner Buffet",
+      "section": "food",
+      "caption": "NB: We do outside catering.",
+      "items": [
+        { "id": "lunch-buffet", "name": "Sundowner Buffet", "description": "The famous midday spread — help yourself.", "priceRwf": 9000, "tags": ["signature"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "hot-tea",
+      "name": "Hot Tea",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "african-tea", "name": "African Tea", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "english-tea", "name": "English Tea", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "spice-tea", "name": "Spice Tea", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "ginger-tea", "name": "Ginger Tea", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "lemon-tea", "name": "Lemon Tea", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "ice-lemon-tea", "name": "Ice Lemon Tea", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "green-black-masala-tea", "name": "Green/Black/Masala Tea", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "iced-green-tea", "name": "Iced Green Tea", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "mint-tea", "name": "Mint Tea", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "espresso", "name": "Espresso", "description": null, "priceRwf": 2000, "tags": [], "isAvailable": true },
+        { "id": "espresso-macchiato", "name": "Espresso Macchiato", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "cappuccino", "name": "Cappuccino", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "cafe-latte", "name": "Café Latte", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "latte-macchiato", "name": "Latte Macchiato", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "hot-chocolate", "name": "Hot Chocolate", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "cafe-mocha", "name": "Café Mocha", "description": null, "priceRwf": 4000, "tags": [], "isAvailable": true },
+        { "id": "cafe-americano", "name": "Café Americano", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "regular-coffee", "name": "Regular Coffee", "description": null, "priceRwf": 2000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "cold-coffee",
+      "name": "Cold Coffee",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "iced-cafe-latte", "name": "Iced Café Latte", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "iced-cafe-americano", "name": "Iced Café Americano", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "iced-cafe-mocha", "name": "Iced Café Mocha", "description": null, "priceRwf": 4000, "tags": [], "isAvailable": true },
+        { "id": "iced-black-tea", "name": "Iced Black Tea", "description": null, "priceRwf": 2000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "name": "Soft Drinks",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "soda-fanta", "name": "Soda / Fanta", "description": null, "priceRwf": 1500, "tags": [], "isAvailable": true },
+        { "id": "mineral-water", "name": "Mineral Water", "description": null, "priceRwf": 1000, "tags": [], "isAvailable": true },
+        { "id": "bavaria", "name": "Bavaria (non-alc.)", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "red-bull", "name": "Red Bull", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "panache", "name": "Panache", "description": null, "priceRwf": 1500, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "fresh-drinks",
+      "name": "Fresh Drinks",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "mango-juice", "name": "Mango", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "pineapple-juice", "name": "Pineapple", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "passion-juice", "name": "Passion", "description": "The must-have, according to our regulars.", "priceRwf": 5000, "tags": ["signature"], "isAvailable": true },
+        { "id": "tree-tomato-juice", "name": "Tree Tomato", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "cocktail-juice", "name": "Cocktail Juice", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "watermelon-juice", "name": "Watermelon", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "apple-juice", "name": "Apple Juice", "description": null, "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "orange-juice", "name": "Orange", "description": null, "priceRwf": 10000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "smoothies",
+      "name": "Smoothies",
+      "section": "drinks",
+      "caption": "All smoothies — 8,000 RWF.",
+      "items": [
+        { "id": "strawberry-banana-smoothie", "name": "Strawberry Banana", "description": "Strawberries, banana, milk & honey.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "mango-smoothie", "name": "Mango Smoothie", "description": "Fresh mango, yoghurt & milk.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "green-smoothie", "name": "Green Smoothie", "description": "Spinach, banana & apple.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "choc-pb-smoothie", "name": "Chocolate Peanut Butter", "description": "Banana, peanut butter, cocoa & milk.", "priceRwf": 8000, "tags": [], "isAvailable": true },
+        { "id": "sundowner-special-smoothie", "name": "Sundowner Special", "description": "Pineapple, mango, banana & coconut milk.", "priceRwf": 8000, "tags": ["signature"], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "lemonades-milkshakes",
+      "name": "Lemonades & Milkshakes",
+      "section": "drinks",
+      "caption": "Lemonades — 6,000 RWF · Milkshakes — 6,000 RWF.",
+      "items": [
+        { "id": "classic-lemonade", "name": "Classic Lemonade", "description": "Fresh lemon juice, honey & ice.", "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "mint-lemonade", "name": "Mint Lemonade", "description": "Lemon & fresh mint.", "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "fruit-lemonades", "name": "Fruit Lemonades", "description": "Choose from: pineapple, watermelon, strawberry.", "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "milkshakes", "name": "Milkshakes", "description": "Choose from: vanilla, chocolate, strawberry.", "priceRwf": 6000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "detox",
+      "name": "Detox",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "green-detox", "name": "Green Detox", "description": "Spinach, cucumber, apple & lemon.", "priceRwf": 7000, "tags": [], "isAvailable": true },
+        { "id": "ginger-detox", "name": "Ginger Detox", "description": "Lemon, ginger & honey.", "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "turmeric-detox", "name": "Turmeric Detox", "description": "Turmeric, lemon & honey.", "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "apple-cinnamon-detox", "name": "Apple Cinnamon Detox", "description": "Fresh apple juice infused with cinnamon.", "priceRwf": 10000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "beers",
+      "name": "Beers",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "primus-50", "name": "Primus 50cl", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "mutzig-33", "name": "Mutzig 33cl", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "heineken", "name": "Heineken", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "amstel", "name": "Amstel", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "skol-65", "name": "Skol 65cl", "description": null, "priceRwf": 4000, "tags": [], "isAvailable": true },
+        { "id": "skol-can", "name": "Skol Lager Can", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "skol-50", "name": "Skol Lager 50cl", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "skol-33", "name": "Skol 33cl", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "virunga", "name": "Virunga", "description": null, "priceRwf": 2500, "tags": [], "isAvailable": true },
+        { "id": "savannah", "name": "Savannah", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "smirnoff-ice", "name": "Smirnoff Ice", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "guinness", "name": "Guinness", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "tusker-lager", "name": "Tusker Lager", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "tusker-malt", "name": "Tusker Malt", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "tusker-lite", "name": "Tusker Lite", "description": null, "priceRwf": 3000, "tags": [], "isAvailable": true },
+        { "id": "draft-mutzig", "name": "Draft Mutzig", "description": null, "priceRwf": 4000, "tags": [], "isAvailable": true },
+        { "id": "draft-amstel", "name": "Draft Amstel", "description": null, "priceRwf": 4500, "tags": [], "isAvailable": true },
+        { "id": "leffe", "name": "Leffe", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "stella", "name": "Stella", "description": null, "priceRwf": 4500, "tags": [], "isAvailable": true },
+        { "id": "desperados", "name": "Desperados", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "corona", "name": "Corona Extra", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "canned-drinks",
+      "name": "Canned Drinks",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "smirnoff-guarana", "name": "Smirnoff Guarana", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "exo", "name": "Exo", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true },
+        { "id": "pablo", "name": "Pablo", "description": null, "priceRwf": 4000, "tags": [], "isAvailable": true },
+        { "id": "kiki", "name": "Kiki", "description": null, "priceRwf": 4000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "cocktails",
+      "name": "Cocktails",
+      "section": "drinks",
+      "caption": null,
+      "items": [
+        { "id": "mojito", "name": "Mojito", "description": "White rum, lemon juice, mint leaves, sugar syrup, crushed ice, soda water.", "priceRwf": 9000, "tags": [], "isAvailable": true },
+        { "id": "pina-colada", "name": "Piña Colada", "description": "Coconut rum, Cointreau, pineapple juice, coconut milk.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "long-island", "name": "Long Island Iced Tea", "description": "Vodka, gin, rum, tequila, Cointreau and Coca-Cola.", "priceRwf": 15000, "tags": [], "isAvailable": true },
+        { "id": "cosmopolitan", "name": "Cosmopolitan", "description": "Vodka, Cointreau, lemon juice, strawberry syrup.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "margarita", "name": "Margarita", "description": "Tequila, Cointreau, lemon juice.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "tequila-sunrise", "name": "Tequila Sunrise", "description": "Tequila, orange juice, grenadine.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "dawa", "name": "Dawa", "description": "Vodka, honey, ginger, lemon juice.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "white-black-russian", "name": "White / Black Russian", "description": "Vodka, Kahlúa, cream.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "sundowner-spiced", "name": "Sundowner Spiced", "description": "Vodka, gin, Cointreau, lemon juice, ginger juice, passion juice.", "priceRwf": 12000, "tags": ["signature"], "isAvailable": true },
+        { "id": "espresso-martini", "name": "Espresso Martini", "description": "Vodka, coffee liquor, syrup, espresso.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "daiquiri", "name": "Daiquiri", "description": "White rum, lemon juice, syrup.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "paradise-tropical", "name": "Paradise Tropical Layered", "description": "Pineapple juice, coconut rum, blue curaçao, water, grenadine.", "priceRwf": 12000, "tags": [], "isAvailable": true },
+        { "id": "whisky-cocktail", "name": "Whisky Cocktail", "description": "Jameson, ginger, lemon juice, honey.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "daiquiri-strawberry", "name": "Daiquiri Strawberry", "description": "White rum, strawberry, lemon juice.", "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "campari-tonic", "name": "Campari Tonic", "description": "Campari, tonic water.", "priceRwf": 7000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "wine-red",
+      "name": "Red Wine",
+      "section": "drinks",
+      "caption": "Bottle unless noted.",
+      "items": [
+        { "id": "baron-darignac-red", "name": "Baron d'Arignac", "description": null, "priceRwf": 30000, "tags": [], "isAvailable": true },
+        { "id": "le-grand-verdu", "name": "Le Grand Verdu (Merlot Cabernet Sauvignon)", "description": null, "priceRwf": 50000, "tags": [], "isAvailable": true },
+        { "id": "orbiel-merlot", "name": "Orbiel & Frères Merlot", "description": null, "priceRwf": 35000, "tags": [], "isAvailable": true },
+        { "id": "domaine-belgeon", "name": "Domaine Belgeon", "description": null, "priceRwf": 30000, "tags": [], "isAvailable": true },
+        { "id": "nederburg-red", "name": "Nederburg", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "grand-sud-red", "name": "Grand Sud", "description": null, "priceRwf": 30000, "tags": [], "isAvailable": true },
+        { "id": "pinta-negra-red", "name": "Pinta Negra", "description": null, "priceRwf": 30000, "tags": [], "isAvailable": true },
+        { "id": "four-cousins-red", "name": "Four Cousins", "description": null, "priceRwf": 35000, "tags": [], "isAvailable": true },
+        { "id": "calvet", "name": "Calvet", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "cuvee-kiwi-malbec", "name": "Cuvée Kiwi Malbec", "description": null, "priceRwf": 35000, "tags": [], "isAvailable": true },
+        { "id": "bg-nature-sweet", "name": "B&G Nature Sweet Wine", "description": null, "priceRwf": 50000, "tags": [], "isAvailable": true },
+        { "id": "fleur-du-cap-merlot", "name": "Fleur du Cap Merlot", "description": null, "priceRwf": 50000, "tags": [], "isAvailable": true },
+        { "id": "fleur-du-cap-sauvignon", "name": "Fleur du Cap Sauvignon", "description": null, "priceRwf": 50000, "tags": [], "isAvailable": true },
+        { "id": "house-wine-glass-box", "name": "House Wine (glass, from box)", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true },
+        { "id": "house-wine-glass-bottle", "name": "House Wine (glass, from bottle)", "description": null, "priceRwf": 10000, "tags": [], "isAvailable": true },
+        { "id": "pichet-craft", "name": "Pichet / Craft", "description": null, "priceRwf": 12000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "wine-white",
+      "name": "White Wine",
+      "section": "drinks",
+      "caption": "Bottle unless noted.",
+      "items": [
+        { "id": "domaine-bergeon-white", "name": "Domaine Bergeon", "description": null, "priceRwf": null, "tags": [], "isAvailable": true },
+        { "id": "nederburg-white", "name": "Nederburg", "description": null, "priceRwf": 35000, "tags": [], "isAvailable": true },
+        { "id": "grand-sud-white", "name": "Grand Sud", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "pinta-negra-white", "name": "Pinta Negra", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "baron-darignac-white", "name": "Baron d'Arignac", "description": null, "priceRwf": 30000, "tags": [], "isAvailable": true },
+        { "id": "four-cousins-white", "name": "Four Cousins", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "rose-wine", "name": "Rosé Wine", "description": null, "priceRwf": 30000, "tags": [], "isAvailable": true },
+        { "id": "caze-blanque-sauvignon", "name": "Caze Blanque Sauvignon", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "orbiel-chardonnay", "name": "Orbiel & Frères Chardonnay", "description": null, "priceRwf": 35000, "tags": [], "isAvailable": true },
+        { "id": "cuvee-kiwi-chardonnay", "name": "Cuvée Kiwi Chardonnay", "description": null, "priceRwf": 35000, "tags": [], "isAvailable": true },
+        { "id": "nederburg-chardonnay", "name": "Nederburg Chardonnay", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "nederburg-sauvignon", "name": "Nederburg Sauvignon", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "wine-sparkling",
+      "name": "Sparkling & Champagne",
+      "section": "drinks",
+      "caption": "Bottle unless noted.",
+      "items": [
+        { "id": "prosecco", "name": "Prosecco", "description": null, "priceRwf": 45000, "tags": [], "isAvailable": true },
+        { "id": "prosecco-extra-dry", "name": "Prosecco / Extra Dry", "description": null, "priceRwf": 45000, "tags": [], "isAvailable": true },
+        { "id": "baron-darignac-sparkling", "name": "Baron d'Arignac", "description": null, "priceRwf": 40000, "tags": [], "isAvailable": true },
+        { "id": "prosecco-villani", "name": "Prosecco Villani", "description": null, "priceRwf": 45000, "tags": [], "isAvailable": true },
+        { "id": "freixenet-brut", "name": "Freixenet Cordon Negro Brut", "description": null, "priceRwf": 60000, "tags": [], "isAvailable": true },
+        { "id": "jp-chenet-blanc", "name": "JP Chenet Blanc de Blanc", "description": null, "priceRwf": 45000, "tags": [], "isAvailable": true },
+        { "id": "caprice-0", "name": "Caprice 0% alc.", "description": null, "priceRwf": 60000, "tags": [], "isAvailable": true },
+        { "id": "nederburg-rose", "name": "Nederburg Rosé", "description": null, "priceRwf": 35000, "tags": [], "isAvailable": true },
+        { "id": "moet", "name": "Moët (Champagne)", "description": null, "priceRwf": 250000, "tags": [], "isAvailable": true },
+        { "id": "veuve-clicquot", "name": "Veuve Clicquot (Champagne)", "description": null, "priceRwf": 280000, "tags": [], "isAvailable": true },
+        { "id": "belaire", "name": "Belaire (Champagne)", "description": null, "priceRwf": 200000, "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "liquor",
+      "name": "Liquor",
+      "section": "drinks",
+      "caption": null,
+      "variantLabels": ["Tot", "Glass", "Bottle"],
+      "items": [
+        { "id": "baileys", "name": "Bailey's", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "Glass", "priceRwf": 20000 }, { "label": "Bottle", "priceRwf": 90000 }], "tags": [], "isAvailable": true },
+        { "id": "amarula", "name": "Amarula", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "Glass", "priceRwf": 16000 }, { "label": "Bottle", "priceRwf": 80000 }], "tags": [], "isAvailable": true },
+        { "id": "cointreau", "name": "Cointreau", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "Glass", "priceRwf": 20000 }, { "label": "Bottle", "priceRwf": 130000 }], "tags": [], "isAvailable": true },
+        { "id": "martini", "name": "Martini", "description": null, "priceRwf": null, "variants": [{ "label": "Glass", "priceRwf": 12000 }, { "label": "Bottle", "priceRwf": 60000 }], "tags": [], "isAvailable": true },
+        { "id": "grand-marnier", "name": "Grand Marnier", "description": null, "priceRwf": null, "variants": [{ "label": "Glass", "priceRwf": 40000 }, { "label": "Bottle", "priceRwf": 200000 }], "tags": [], "isAvailable": true },
+        { "id": "sheridans", "name": "Sheridan's", "description": null, "priceRwf": null, "variants": [{ "label": "Glass", "priceRwf": 40000 }, { "label": "Bottle", "priceRwf": 200000 }], "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "whiskey",
+      "name": "Whiskey",
+      "section": "drinks",
+      "caption": null,
+      "variantLabels": ["Tot", "¼ Btl", "Bottle"],
+      "items": [
+        { "id": "double-black-label", "name": "Double Black Label", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 6000 }, { "label": "¼ Btl", "priceRwf": 35000 }, { "label": "Bottle", "priceRwf": 160000 }], "tags": [], "isAvailable": true },
+        { "id": "black-label", "name": "Black Label", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "¼ Btl", "priceRwf": 25000 }, { "label": "Bottle", "priceRwf": 130000 }], "tags": [], "isAvailable": true },
+        { "id": "red-label", "name": "Red Label", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "chivas-12", "name": "Chivas 12", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "¼ Btl", "priceRwf": 30000 }, { "label": "Bottle", "priceRwf": 150000 }], "tags": [], "isAvailable": true },
+        { "id": "chivas-18", "name": "Chivas 18", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 8000 }, { "label": "¼ Btl", "priceRwf": 60000 }, { "label": "Bottle", "priceRwf": 300000 }], "tags": [], "isAvailable": true },
+        { "id": "grants", "name": "Grant's", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "jack-daniels", "name": "Jack Daniel's", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "¼ Btl", "priceRwf": 25000 }, { "label": "Bottle", "priceRwf": 130000 }], "tags": [], "isAvailable": true },
+        { "id": "jack-daniels-honey", "name": "Jack Daniel's Honey", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 6000 }, { "label": "¼ Btl", "priceRwf": 30000 }, { "label": "Bottle", "priceRwf": 140000 }], "tags": [], "isAvailable": true },
+        { "id": "jameson", "name": "Jameson Whisky", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 4000 }, { "label": "¼ Btl", "priceRwf": 20000 }, { "label": "Bottle", "priceRwf": 90000 }], "tags": [], "isAvailable": true },
+        { "id": "jameson-black-barrel", "name": "Jameson Black Barrel", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "¼ Btl", "priceRwf": 30000 }, { "label": "Bottle", "priceRwf": 120000 }], "tags": [], "isAvailable": true },
+        { "id": "ballantines", "name": "Ballantine's", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 75000 }], "tags": [], "isAvailable": true },
+        { "id": "glenfiddich-12", "name": "Glenfiddich 12", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 8000 }, { "label": "¼ Btl", "priceRwf": 60000 }, { "label": "Bottle", "priceRwf": 300000 }], "tags": [], "isAvailable": true },
+        { "id": "glenfiddich-15", "name": "Glenfiddich 15", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 10000 }, { "label": "¼ Btl", "priceRwf": 70000 }, { "label": "Bottle", "priceRwf": 350000 }], "tags": [], "isAvailable": true },
+        { "id": "glenfiddich-18", "name": "Glenfiddich 18", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 12000 }, { "label": "¼ Btl", "priceRwf": 110000 }, { "label": "Bottle", "priceRwf": 400000 }], "tags": [], "isAvailable": true },
+        { "id": "glenlivet", "name": "Glenlivet", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 8000 }, { "label": "¼ Btl", "priceRwf": 50000 }, { "label": "Bottle", "priceRwf": null }], "tags": [], "isAvailable": true },
+        { "id": "glenlivet-15", "name": "Glenlivet 15", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 10000 }, { "label": "¼ Btl", "priceRwf": 80000 }, { "label": "Bottle", "priceRwf": null }], "tags": [], "isAvailable": true },
+        { "id": "glenlivet-18", "name": "Glenlivet 18", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 15000 }, { "label": "¼ Btl", "priceRwf": 100000 }, { "label": "Bottle", "priceRwf": null }], "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "gin",
+      "name": "Gin",
+      "section": "drinks",
+      "caption": null,
+      "variantLabels": ["Tot", "¼ Btl", "Bottle"],
+      "items": [
+        { "id": "gordons", "name": "Gordon's Gin", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "beefeater", "name": "Beefeater", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "bombay", "name": "Bombay Gin", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "¼ Btl", "priceRwf": 30000 }, { "label": "Bottle", "priceRwf": 140000 }], "tags": [], "isAvailable": true },
+        { "id": "gin-unknown", "name": "Premium Gin (name to confirm)", "description": "Name obscured in the source menu — to be confirmed.", "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 7000 }, { "label": "¼ Btl", "priceRwf": 45000 }, { "label": "Bottle", "priceRwf": 220000 }], "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "section": "drinks",
+      "caption": null,
+      "variantLabels": ["Tot", "¼ Btl", "Bottle"],
+      "items": [
+        { "id": "courvoisier-vsop", "name": "Courvoisier VSOP", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 10000 }, { "label": "¼ Btl", "priceRwf": 70000 }, { "label": "Bottle", "priceRwf": 350000 }], "tags": [], "isAvailable": true },
+        { "id": "courvoisier-vs", "name": "Courvoisier VS", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 8000 }, { "label": "¼ Btl", "priceRwf": 50000 }, { "label": "Bottle", "priceRwf": 250000 }], "tags": [], "isAvailable": true },
+        { "id": "hennessy-vs", "name": "Hennessy VS", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 9000 }, { "label": "¼ Btl", "priceRwf": 60000 }, { "label": "Bottle", "priceRwf": 300000 }], "tags": [], "isAvailable": true },
+        { "id": "hennessy-vsop", "name": "Hennessy VSOP", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 10000 }, { "label": "¼ Btl", "priceRwf": 70000 }, { "label": "Bottle", "priceRwf": 350000 }], "tags": [], "isAvailable": true },
+        { "id": "martel-vs", "name": "Martel VS", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 8000 }, { "label": "¼ Btl", "priceRwf": 50000 }, { "label": "Bottle", "priceRwf": 250000 }], "tags": [], "isAvailable": true },
+        { "id": "martel-vsop", "name": "Martel VSOP", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 10000 }, { "label": "¼ Btl", "priceRwf": 70000 }, { "label": "Bottle", "priceRwf": 350000 }], "tags": [], "isAvailable": true },
+        { "id": "remy-martin-vsop", "name": "Remy Martin VSOP", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 10000 }, { "label": "¼ Btl", "priceRwf": 70000 }, { "label": "Bottle", "priceRwf": 350000 }], "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "rum",
+      "name": "Rum",
+      "section": "drinks",
+      "caption": null,
+      "variantLabels": ["Tot", "¼ Btl", "Bottle"],
+      "items": [
+        { "id": "bacardi", "name": "Bacardi Black/Gold", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "captain-morgan-black", "name": "Captain Morgan Black", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "captain-morgan-spiced", "name": "Captain Morgan Spiced", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "¼ Btl", "priceRwf": 15000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "havana", "name": "Havana Black/Gold", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 4000 }, { "label": "¼ Btl", "priceRwf": 20000 }, { "label": "Bottle", "priceRwf": 100000 }], "tags": [], "isAvailable": true },
+        { "id": "malibu", "name": "Malibu", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 4000 }, { "label": "¼ Btl", "priceRwf": 20000 }, { "label": "Bottle", "priceRwf": 100000 }], "tags": [], "isAvailable": true }
+      ]
+    },
+    {
+      "id": "tequila-shots",
+      "name": "Tequila / Shots",
+      "section": "drinks",
+      "caption": null,
+      "variantLabels": ["Tot", "Bottle"],
+      "items": [
+        { "id": "camino", "name": "Camino", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 3000 }, { "label": "Bottle", "priceRwf": 70000 }], "tags": [], "isAvailable": true },
+        { "id": "olmeca", "name": "Olmeca Silver/Gold", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }, { "label": "Bottle", "priceRwf": 110000 }], "tags": [], "isAvailable": true },
+        { "id": "patron", "name": "Patrón", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 12000 }, { "label": "Bottle", "priceRwf": 300000 }], "tags": [], "isAvailable": true },
+        { "id": "jagermeister", "name": "Jägermeister", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 4000 }, { "label": "Bottle", "priceRwf": 90000 }], "tags": [], "isAvailable": true },
+        { "id": "b52", "name": "B52", "description": null, "priceRwf": null, "variants": [{ "label": "Tot", "priceRwf": 5000 }], "tags": [], "isAvailable": true }
+      ]
+    }
+  ]
+}

@@ -1,26 +1,104 @@
 @import "tailwindcss";
 
+/* ---------------------------------------------------------------------------
+   Sundowner design tokens — from Sundowner-Brand-Identity.html
+   Palette of a Kigali sunset over an open flame.
+--------------------------------------------------------------------------- */
+@theme {
+  /* Brand colors */
+  --color-night: #1a1614; /* Charcoal Night — primary base */
+  --color-char: #241e1b; /* elevated surfaces on night */
+  --color-ember: #c1440e; /* fire, urgency, CTAs */
+  --color-terra: #d9622b; /* secondary warm, dusk glow */
+  --color-gold: #eba43b; /* Sundowner Gold — hero highlights */
+  --color-gold-lt: #f4c46a;
+  --color-cream: #f5ecdd; /* Warm Cream — paper, light surfaces */
+  --color-cream-2: #efe3d0;
+  --color-smoke: #8b8177; /* muted text on night */
+  --color-dusk: #4e2f52; /* Dusk Violet — after-dark depth */
+  --color-dusk-lt: #7a4e80;
+  --color-line: rgba(245, 236, 221, 0.14); /* hairlines on night */
+  --color-line-dark: rgba(26, 22, 20, 0.15); /* hairlines on cream */
+
+  /* Typography */
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-night);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Accessible focus — gold ring everywhere, visible on both night and cream. */
+:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-night);
+}
+
+/* The sunset gradient — always gold → ember → dusk, like a real sundown. */
+.gradient-sundown {
+  background-image: linear-gradient(
+    135deg,
+    var(--color-gold) 0%,
+    var(--color-ember) 55%,
+    var(--color-dusk) 100%
+  );
+}
+
+.text-gradient-sundown {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-gold-lt) 0%,
+    var(--color-gold) 40%,
+    var(--color-terra) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Hero glow — radial sun rising from the bottom of a section. */
+.hero-glow {
+  background:
+    radial-gradient(120% 90% at 50% 120%, rgba(235, 164, 59, 0.3), transparent 55%),
+    radial-gradient(90% 70% at 80% -10%, rgba(78, 47, 82, 0.55), transparent 60%),
+    linear-gradient(180deg, #120f0e 0%, #1a1614 60%, #241e1b 100%);
+}
+
+/* Dotted price leaders on menu rows (matches the printed menu). */
+.dots {
+  flex: 1;
+  border-bottom: 1px dotted rgba(245, 236, 221, 0.25);
+  transform: translateY(-4px);
+  min-width: 1.5rem;
+}
+
+/* Respect reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

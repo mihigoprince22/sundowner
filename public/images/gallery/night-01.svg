@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Placeholder image: Friday night floor">
+  <defs>
+    <linearGradient id="bg-night-01" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1614"/>
+      <stop offset="1" stop-color="#120F0E"/>
+    </linearGradient>
+    <radialGradient id="sun-night-01" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D9622B"/>
+      <stop offset="0.6" stop-color="#4E2F52"/>
+      <stop offset="1" stop-color="#4E2F52" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg-night-01)"/>
+  <circle cx="400" cy="624" r="256" fill="url(#sun-night-01)" opacity="0.85"/>
+  <line x1="144" y1="656" x2="656" y2="656" stroke="#F5ECDD" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <line x1="224.00000000000003" y1="704" x2="576" y2="704" stroke="#F5ECDD" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <text x="400" y="128" text-anchor="middle" fill="#F5ECDD" font-family="Georgia, serif" font-size="44" font-style="italic" opacity="0.9">Friday night floor</text>
+  <text x="400" y="176" text-anchor="middle" fill="#8B8177" font-family="Arial, sans-serif" font-size="24" letter-spacing="3" opacity="0.9">REAL PHOTO COMING SOON</text>
+</svg>
