@@ -1,10 +1,9 @@
 /**
- * Seed the Sundowner database from the Phase 1 static data.
+ * Seed the Sundowner database from the verified dual-venue static data.
  * Idempotent: menu upserts by id; events/gallery seed only when empty.
  *
  * Run (Node 20.9+):
  *   node --env-file=.env.local scripts/seed.mjs
- * (DATABASE_URL must point at your Supabase Postgres connection.)
  */
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -22,23 +21,59 @@ if (!DATABASE_URL) {
 
 const menu = JSON.parse(readFileSync(join(root, "src/data/menu.json"), "utf8"));
 
-// Events + gallery mirror src/data/events.ts and src/lib/data.ts defaults.
 const events = [
-  { title: "Friday Hip-Hop Night", datetime: null, schedule: "Every Friday · from 9 PM till late", description: "The one that made the name. The grill keeps going, the DJ takes over, and the floor fills up. Friday. Hip-hop. Goat ribs. You know the move.", image_url: "/images/events/friday-hiphop.svg", is_recurring: true, sort_order: 0 },
-  { title: "Lunch Buffet — 9,000 RWF", datetime: null, schedule: "Every day · from midday until it's gone", description: "The famous midday spread. Rice, stews, sauces, greens and more — help yourself, then go back for seconds. The best-value lunch in Kimihurura.", image_url: "/images/events/lunch-buffet.svg", is_recurring: true, sort_order: 1 },
-  { title: "Live Music Through the Week", datetime: null, schedule: "Weeknights · from sundown", description: "Cold beers, plates off the grill, and live music as the sky turns gold. Golden hour hits different here.", image_url: "/images/events/live-music.svg", is_recurring: true, sort_order: 2 },
+  {
+    title: "Daily Rwandan Lunch Buffet — 9,000 RWF",
+    datetime: null,
+    schedule: "Every Day · 12:00 PM – 3:30 PM",
+    description:
+      "Kigali's beloved midday spread: traditional Rwandan & East African dishes, stews, plantains, greens, salads, and vegetarian-friendly options. Outside Catering also available.",
+    image_url: "/images/events/lunch-buffet.svg",
+    is_recurring: true,
+    sort_order: 0,
+  },
+  {
+    title: "Friday Hip-Hop Night",
+    datetime: null,
+    schedule: "Every Friday · 9:00 PM – 1:00 AM",
+    description:
+      "Wood-roasted Nyama Choma off the grill, signature cocktails on the Kimihurura patio, and Kigali's finest hip-hop selectors after dark.",
+    image_url: "/images/events/friday-hiphop.svg",
+    is_recurring: true,
+    sort_order: 1,
+  },
+  {
+    title: "Way Back When Saturdays with DJ Kagz",
+    datetime: null,
+    schedule: "Every Saturday · 8:30 PM – 1:00 AM",
+    description:
+      "Timeless R&B, Soul, 90s/2000s throwbacks, and Old School Classics curated by DJ Kagz under the warm lights of the Kimihurura garden.",
+    image_url: "/images/events/live-music.svg",
+    is_recurring: true,
+    sort_order: 2,
+  },
+  {
+    title: "Live Sports & BK Arena Event Hospitality",
+    datetime: null,
+    schedule: "Daily & Arena Event Days · BK Arena, Remera",
+    description:
+      "Multiscreen live sports broadcasts alongside pre-show and post-game dining for BAL championships, Giants of Africa, concerts, and conferences.",
+    image_url: "/images/gallery/venue-02.svg",
+    is_recurring: true,
+    sort_order: 3,
+  },
 ];
 
 const gallery = [
-  { url: "/images/gallery/grill-01.svg", alt: "Goat ribs on the open grill", category: "The grill", sort_order: 0 },
-  { url: "/images/gallery/food-01.svg", alt: "Nyama choma platter for sharing", category: "Food", sort_order: 1 },
-  { url: "/images/gallery/night-01.svg", alt: "The dance floor on a Friday night", category: "After dark", sort_order: 2 },
-  { url: "/images/gallery/venue-01.svg", alt: "Open-air seating at dusk", category: "The venue", sort_order: 3 },
-  { url: "/images/gallery/food-02.svg", alt: "Brochettes and cold beer", category: "Food", sort_order: 4 },
-  { url: "/images/gallery/night-02.svg", alt: "DJ and full floor after midnight", category: "After dark", sort_order: 5 },
-  { url: "/images/gallery/grill-02.svg", alt: "Whole tilapia over the coals", category: "The grill", sort_order: 6 },
-  { url: "/images/gallery/venue-02.svg", alt: "Golden-hour drinks on the terrace", category: "The venue", sort_order: 7 },
-  { url: "/images/gallery/food-03.svg", alt: "The lunch buffet spread", category: "Food", sort_order: 8 },
+  { url: "/images/gallery/venue-01.svg", alt: "Client Photography Slot — Kimihurura Garden Patio (Wide Angle)", category: "Kimihurura Patio", sort_order: 0 },
+  { url: "/images/gallery/food-01.svg", alt: "Client Photography Slot — Signature Nyama Choma Platter (Macro)", category: "Nyama Choma", sort_order: 1 },
+  { url: "/images/gallery/venue-02.svg", alt: "Client Photography Slot — BK Arena Sports Cafe Concourse", category: "BK Arena Cafe", sort_order: 2 },
+  { url: "/images/gallery/food-03.svg", alt: "Client Photography Slot — Daily 9,000 RWF Rwandan Lunch Buffet", category: "Daily Buffet", sort_order: 3 },
+  { url: "/images/gallery/grill-01.svg", alt: "Client Photography Slot — Wood-Roasted Goat Ribs Over Open Coals", category: "The Grill", sort_order: 4 },
+  { url: "/images/gallery/food-02.svg", alt: "Client Photography Slot — Brochettes & Cold Skol on the Terrace", category: "Food & Bar", sort_order: 5 },
+  { url: "/images/gallery/grill-02.svg", alt: "Client Photography Slot — Whole Grilled Tilapia & Fresh Salsa", category: "The Grill", sort_order: 6 },
+  { url: "/images/gallery/night-01.svg", alt: "Client Photography Slot — Friday Hip-Hop Night Atmosphere", category: "After Dark", sort_order: 7 },
+  { url: "/images/gallery/night-02.svg", alt: "Client Photography Slot — Way Back When Saturday DJ Night (DJ Kagz)", category: "After Dark", sort_order: 8 },
 ];
 
 const sql = postgres(DATABASE_URL, { prepare: false, max: 1 });
@@ -73,8 +108,6 @@ try {
           variants = excluded.variants, tags = excluded.tags,
           image_url = excluded.image_url, sort_order = excluded.sort_order
       `;
-      // NB: is_available is intentionally NOT overwritten on re-seed so staff
-      // stock toggles survive a re-run.
       itemN++;
     }
   }

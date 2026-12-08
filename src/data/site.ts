@@ -1,20 +1,25 @@
 /**
- * Central site configuration — single source of truth for contact details,
- * hours, socials and env-driven settings. Change values here (or in .env)
- * and they propagate everywhere: header, footer, contact page, JSON-LD.
+ * Central site configuration — single source of truth for brand details,
+ * primary contacts, hours, socials and env-driven settings.
+ * Dual-venue specifics live in `src/data/venues.ts`.
  */
+import { getVenueById } from "./venues";
+
+const flagship = getVenueById("kimihurura");
+const sportsCafe = getVenueById("bk-arena");
 
 export const site = {
   name: "Sundowner",
   legalName: "Sundowner Ltd",
-  tagline: "Fire. Flavour. After dark.",
+  tagline: "Where Good Friends Meet",
+  descriptor: "After Dark | Bar & Grill",
   description:
-    "Sundowner is Kimihurura's legendary bar & grill — Kigali's best nyama choma, cold beers, cocktails and Friday-night hip-hop, from golden hour to last call.",
+    "Sundowner is one of Kigali's most cherished social dining institutions — spanning our open-air garden grill & patio in Kimihurura and Sundowner Sports Cafe inside BK Arena. Famous for our daily 9,000 RWF Rwandan lunch buffet, wood-roasted Kenyan-style Nyama Choma, outside catering, live sports, and weekend DJ culture.",
 
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundowner.rw",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sundowner-one.vercel.app",
 
   address: {
-    street: "KG 625 St",
+    street: "KG 625 St #2",
     neighbourhood: "Kimihurura",
     district: "Gasabo",
     city: "Kigali",
@@ -22,40 +27,35 @@ export const site = {
     countryCode: "RW",
   },
 
-  // Tap-to-call number (no spaces) and human-readable form.
-  phone: "+250787395868",
-  phoneDisplay: "+250 787 395 868",
+  phone: flagship.contacts.phone,
+  phoneDisplay: flagship.contacts.phoneDisplay,
+  secondaryPhone: "+250783504455",
+  secondaryPhoneDisplay: "+250 783 504 455",
+  email: flagship.contacts.email,
 
-  // WhatsApp number in international format without "+" (wa.me format).
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "250787395868",
+  whatsappNumber:
+    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "250787395868",
 
   hours: {
-    /** Shown to humans */
-    display: "Open daily · 11:00 AM – late (weekends to ~1:00 AM)",
-    /** Schema.org openingHours — conservative "late" = midnight weekdays, 1AM weekends. Confirm with owner. */
-    schema: ["Mo-Th 11:00-24:00", "Fr-Sa 11:00-01:00", "Su 11:00-24:00"],
+    display:
+      "Mon–Thu 8:00 AM – 12:00 AM · Fri–Sat 8:00 AM – 1:00 AM · Sun 9:00 AM – 12:00 AM",
+    shortDisplay: "Open daily from 8:00 AM (Sun 9:00 AM) till midnight / 1:00 AM",
+    schema: ["Mo-Th 08:00-24:00", "Fr-Sa 08:00-01:00", "Su 09:00-24:00"],
   },
 
   socials: {
-    // Placeholder handles — confirm/replace with the real accounts.
-    instagram: "https://instagram.com/sundowner.kigali",
+    instagram: flagship.contacts.instagramUrl,
+    instagramSportsCafe: sportsCafe.contacts.instagramUrl,
     facebook: "https://facebook.com/sundownerkigali",
     tripadvisor:
       "https://www.tripadvisor.com/Restaurant_Review-g293829-d3422165-Reviews-Sundowner-Kigali_Kigali_Province.html",
   },
 
-  /** Google Maps link — no API key needed. */
-  mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Sundowner+Bar+%26+Grill%2C+KG+625+St%2C+Kimihurura%2C+Kigali",
+  mapsUrl: flagship.mapsUrl,
 
-  /**
-   * Number of physical tables. Used from Phase 3 onward to generate/validate
-   * table QR codes. Single configurable value — set NEXT_PUBLIC_TABLE_COUNT
-   * in .env to change it.
-   */
   tableCount: Number(process.env.NEXT_PUBLIC_TABLE_COUNT ?? 30),
 
-  priceRange: "RWF 1,000–25,000 (grill & kitchen)",
+  priceRange: "RWF 1,500–80,000 (Daily Buffet 9,000 RWF · Nyama Choma & Grill)",
 } as const;
 
 /** Build a WhatsApp click-to-chat URL with a pre-filled message. */
@@ -66,7 +66,11 @@ export function whatsappLink(message: string): string {
 export const whatsappMessages = {
   general: "Hi Sundowner! I have a question.",
   reserve:
-    "Hi Sundowner! I'd like to reserve a table. Name: ___ · Date: ___ · Time: ___ · Party size: ___",
-  order: "Hi Sundowner! I'd like to place an order.",
-  event: "Hi Sundowner! I'd like to ask about an event.",
+    "Hi Sundowner! I'd like to reserve a table.\nVenue: Sundowner Restaurant — Kimihurura\nName: ___\nDate: ___\nTime: ___\nParty size: ___",
+  order:
+    "Hi Sundowner! I'd like to place a pre-order so it's ready off the grill.",
+  event:
+    "Hi Sundowner! I'd like to inquire about Outside Catering / a Private Event.",
+  catering:
+    "Hi Sundowner! I'd like a quote for Outside Catering / Private Event hospitality.\nDate: ___\nEstimated guests: ___\nLocation / Venue: ___",
 } as const;

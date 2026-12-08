@@ -1,5 +1,6 @@
-import type { Menu } from "@/lib/menu";
 import { site } from "@/data/site";
+import { getVenueById } from "@/data/venues";
+import type { Menu } from "@/lib/menu";
 
 /** Serialize a schema.org object into a JSON-LD script tag. */
 export function JsonLd({ data }: { data: Record<string, unknown> }) {
@@ -11,30 +12,53 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
   );
 }
 
-/** Restaurant / LocalBusiness schema — used on every page via the root layout. */
+/** Dual-Venue Restaurant / LocalBusiness schema — included via root layout. */
 export function restaurantJsonLd(): Record<string, unknown> {
+  const flagship = getVenueById("kimihurura");
+  const arena = getVenueById("bk-arena");
+
   return {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "@id": `${site.url}#restaurant`,
-    name: site.name,
+    name: flagship.name,
     legalName: site.legalName,
     description: site.description,
     url: site.url,
     telephone: site.phone,
-    servesCuisine: ["African", "Rwandan", "Barbecue", "Grill"],
+    email: site.email,
+    servesCuisine: ["Rwandan", "East African", "Nyama Choma", "Barbecue", "Grill"],
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",
-      streetAddress: `${site.address.street}, ${site.address.neighbourhood}`,
-      addressLocality: site.address.city,
-      addressRegion: site.address.district,
-      addressCountry: site.address.countryCode,
+      streetAddress: `${flagship.address.line1}, ${flagship.address.neighbourhood}`,
+      addressLocality: flagship.address.city,
+      addressRegion: flagship.address.district,
+      addressCountry: flagship.address.countryCode,
     },
     openingHours: site.hours.schema,
     hasMenu: `${site.url}/menu`,
     acceptsReservations: "True",
-    sameAs: [site.socials.instagram, site.socials.facebook, site.socials.tripadvisor],
+    department: [
+      {
+        "@type": "Restaurant",
+        name: arena.name,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: `${arena.address.line1}, ${arena.address.neighbourhood}`,
+          addressLocality: arena.address.city,
+          addressRegion: arena.address.district,
+          addressCountry: arena.address.countryCode,
+        },
+        sameAs: [arena.contacts.instagramUrl],
+      },
+    ],
+    sameAs: [
+      site.socials.instagram,
+      site.socials.instagramSportsCafe,
+      site.socials.facebook,
+      site.socials.tripadvisor,
+    ],
   };
 }
 
@@ -44,7 +68,7 @@ export function menuJsonLd(menu: Menu): Record<string, unknown> {
     "@context": "https://schema.org",
     "@type": "Menu",
     "@id": `${site.url}/menu#menu`,
-    name: `${site.name} Menu`,
+    name: `${site.name} Dual-Venue Menu`,
     inLanguage: "en",
     hasMenuSection: menu.categories.map((cat) => ({
       "@type": "MenuSection",

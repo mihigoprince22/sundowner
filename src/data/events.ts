@@ -1,49 +1,69 @@
-/**
- * Static events data for Phase 1. Moves to Supabase in Phase 2.
- * Recurring events (isRecurring) render with their schedule line instead of a date.
- */
+import type { VenueAvailability } from "./venues";
 
+/**
+ * Verified recurring & hospitality programming across Kimihurura & BK Arena.
+ */
 export type SundownerEvent = {
   id: string;
   title: string;
   /** ISO date-time for one-off events; null for recurring ones. */
   datetime: string | null;
-  /** Human schedule line for recurring events, e.g. "Every Friday · 9 PM till late". */
+  /** Human schedule line for recurring events, e.g. "Every Friday · 9:00 PM – 1:00 AM". */
   schedule: string | null;
   description: string;
   imageUrl: string;
   isRecurring: boolean;
+  venue?: VenueAvailability;
+  photoSlotLabel?: string;
 };
 
 export const events: SundownerEvent[] = [
   {
+    id: "lunch-buffet",
+    title: "Daily Rwandan Lunch Buffet — 9,000 RWF",
+    datetime: null,
+    schedule: "Every Day · 12:00 PM – 3:30 PM",
+    description:
+      "Kigali's beloved midday spread: traditional Rwandan & East African dishes, stews, plantains, greens, salads, and vegetarian-friendly options. Outside Catering also available for offices and private gatherings.",
+    imageUrl: "/images/events/lunch-buffet.svg",
+    isRecurring: true,
+    venue: "both",
+    photoSlotLabel: "Client Photography Slot — Daily 9,000 RWF Rwandan Lunch Buffet",
+  },
+  {
     id: "friday-hiphop",
     title: "Friday Hip-Hop Night",
     datetime: null,
-    schedule: "Every Friday · from 9 PM till late",
+    schedule: "Every Friday · 9:00 PM – 1:00 AM",
     description:
-      "The one that made the name. The grill keeps going, the DJ takes over, and the floor fills up. Friday. Hip-hop. Goat ribs. You know the move.",
+      "The Friday tradition that defined Kimihurura evenings. Wood-roasted Nyama Choma off the grill, signature cocktails on the patio, and Kigali's finest hip-hop selectors after dark.",
     imageUrl: "/images/events/friday-hiphop.svg",
     isRecurring: true,
+    venue: "kimihurura",
+    photoSlotLabel: "Client Photography Slot — Friday Hip-Hop Night Atmosphere",
   },
   {
-    id: "lunch-buffet",
-    title: "Lunch Buffet — 9,000 RWF",
+    id: "way-back-when-saturday",
+    title: "Way Back When Saturdays with DJ Kagz",
     datetime: null,
-    schedule: "Every day · from midday until it's gone",
+    schedule: "Every Saturday · 8:30 PM – 1:00 AM",
     description:
-      "The famous midday spread. Rice, stews, sauces, greens and more — help yourself, then go back for seconds. The best-value lunch in Kimihurura.",
-    imageUrl: "/images/events/lunch-buffet.svg",
-    isRecurring: true,
-  },
-  {
-    id: "live-music-week",
-    title: "Live Music Through the Week",
-    datetime: null,
-    schedule: "Weeknights · from sundown",
-    description:
-      "Cold beers, plates off the grill, and live music as the sky turns gold. Golden hour hits different here.",
+      "Timeless R&B, Soul, 90s/2000s throwbacks, and Old School Classics curated by DJ Kagz under the warm lights of the Kimihurura garden.",
     imageUrl: "/images/events/live-music.svg",
     isRecurring: true,
+    venue: "kimihurura",
+    photoSlotLabel: "Client Photography Slot — Way Back When Saturday DJ Night",
+  },
+  {
+    id: "bk-arena-match-nights",
+    title: "Live Sports & BK Arena Event Hospitality",
+    datetime: null,
+    schedule: "Daily & Arena Event Days · BK Arena, Remera",
+    description:
+      "Multiscreen live football & basketball broadcasts alongside high-energy pre-show and post-game dining for Basketball Africa League (BAL), Giants of Africa, concerts, and international conferences.",
+    imageUrl: "/images/gallery/venue-02.svg",
+    isRecurring: true,
+    venue: "bk-arena",
+    photoSlotLabel: "Client Photography Slot — BK Arena Sports Cafe Concourse",
   },
 ];

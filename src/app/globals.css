@@ -1,104 +1,212 @@
 @import "tailwindcss";
 
 /* ---------------------------------------------------------------------------
-   Sundowner design tokens — from Sundowner-Brand-Identity.html
-   Palette of a Kigali sunset over an open flame.
+   Sundowner Authentic Brand System — Warm Sunlit-to-Golden-Hour Architecture
+   Extracted from official "sundowner RESTAURANT" & "sundowner SPORTS CAFE" marks.
 --------------------------------------------------------------------------- */
+:root {
+  --bg-ivory: #FAF6F0;
+  --bg-sand: #EFE6DA;
+  --ink-espresso: #4A1C0E;
+  --accent-amber: #E69124;
+  --accent-ember: #C85A17;
+  --bg-after-dark: #23140E;
+  --text-muted: #6E4F43;
+  --border-warm: #E2D5C5;
+  --border-warm-strong: #C5B29B;
+  color-scheme: light;
+}
+
 @theme {
-  /* Brand colors */
-  --color-night: #1a1614; /* Charcoal Night — primary base */
-  --color-char: #241e1b; /* elevated surfaces on night */
-  --color-ember: #c1440e; /* fire, urgency, CTAs */
-  --color-terra: #d9622b; /* secondary warm, dusk glow */
-  --color-gold: #eba43b; /* Sundowner Gold — hero highlights */
-  --color-gold-lt: #f4c46a;
-  --color-cream: #f5ecdd; /* Warm Cream — paper, light surfaces */
-  --color-cream-2: #efe3d0;
-  --color-smoke: #8b8177; /* muted text on night */
-  --color-dusk: #4e2f52; /* Dusk Violet — after-dark depth */
-  --color-dusk-lt: #7a4e80;
-  --color-line: rgba(245, 236, 221, 0.14); /* hairlines on night */
-  --color-line-dark: rgba(26, 22, 20, 0.15); /* hairlines on cream */
+  /* Primary Brand Design Tokens */
+  --color-ivory: #FAF6F0; /* 45% — Primary global canvas, hero, menu cards, logo surface */
+  --color-sand: #EFE6DA; /* 15% — Alternating bands, venue cards, buffet callouts, pills */
+  --color-espresso: #4A1C0E; /* 20% — Primary brand ink, H1/H2, wordmark, navbar links */
+  --color-amber: #E69124; /* 12% — Exact logo sunburst; primary CTAs, active tabs, badges */
+  --color-ember: #C85A17; /* 5% — Hover states, Nyama Choma highlights, warm accents */
+  --color-after-dark: #23140E; /* 3% — Reserved ONLY for After Dark band & global Footer */
+  --color-muted: #6E4F43; /* Secondary body copy on light surfaces */
+  --color-border-warm: #E2D5C5; /* 1px hairline borders on light cards */
+  --color-border-strong: #C5B29B; /* 3:1+ accessible form control borders on light surfaces */
+
+  /* Harmonized compatibility tokens for /admin dashboard & legacy utilities */
+  --color-night: #FAF6F0;
+  --color-char: #EFE6DA;
+  --color-cream: #4A1C0E;
+  --color-cream-2: #4A1C0E;
+  --color-smoke: #6E4F43;
+  --color-gold: #E69124;
+  --color-gold-lt: #C85A17;
+  --color-terra: #C85A17;
+  --color-dusk: #23140E;
+  --color-dusk-lt: #4A1C0E;
+  --color-line: #E2D5C5;
+  --color-line-dark: rgba(74, 28, 14, 0.16);
 
   /* Typography */
-  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
-  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-libre-baskerville), "Lora", "EB Garamond", ui-serif, Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), "Montserrat", ui-sans-serif, system-ui, sans-serif;
 }
 
-:root {
-  color-scheme: dark;
-}
-
-html {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
-  background: var(--color-night);
-  color: var(--color-cream);
+  background: var(--bg-ivory);
+  color: var(--ink-espresso);
   font-family: var(--font-sans);
+  line-height: 1.55;
+  text-align: start;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Accessible focus — gold ring everywhere, visible on both night and cream. */
+.theme-after-dark {
+  color-scheme: dark;
+  background-color: var(--bg-after-dark);
+  color: var(--bg-ivory);
+}
+
+/* Editorial display headings match the flared serif wordmark rhythm */
+.font-display {
+  letter-spacing: -0.02em;
+}
+
+/* Sub-brand labels, eyebrows, venue pills, and tracked uppercase navigation */
+.track-subbrand {
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Accessible focus ring visible on both sunlit ivory and dark roast surfaces */
 :focus-visible {
-  outline: 3px solid var(--color-gold);
+  outline: 3px solid var(--accent-amber);
   outline-offset: 2px;
   border-radius: 4px;
 }
 
 ::selection {
-  background: var(--color-gold);
-  color: var(--color-night);
+  background: var(--accent-amber);
+  color: var(--bg-after-dark);
 }
 
-/* The sunset gradient — always gold → ember → dusk, like a real sundown. */
-.gradient-sundown {
+/* Sunlit Hero Ambient Aura (#FAF6F0 canvas with warm golden-hour sunlight) */
+.hero-sunlit {
+  background:
+    radial-gradient(85% 65% at 50% 0%, rgba(230, 145, 36, 0.14), transparent 68%),
+    radial-gradient(70% 60% at 15% 85%, rgba(239, 230, 218, 0.9), transparent 65%),
+    radial-gradient(60% 55% at 88% 75%, rgba(200, 90, 23, 0.08), transparent 60%),
+    linear-gradient(180deg, #FAF6F0 0%, #FAF6F0 72%, #EFE6DA 100%);
+}
+
+/* Soft sunlit page header for interior routes */
+.header-sunlit {
+  background:
+    radial-gradient(80% 90% at 50% 0%, rgba(230, 145, 36, 0.13), transparent 70%),
+    linear-gradient(180deg, #FAF6F0 0%, #EFE6DA 100%);
+}
+
+/* Day-Into-Night Transition Band (#FAF6F0 -> #EFE6DA -> #23140E) */
+.band-day-into-night {
+  background: linear-gradient(
+    180deg,
+    #FAF6F0 0%,
+    #EFE6DA 24%,
+    #3A2016 62%,
+    #23140E 100%
+  );
+}
+
+/* Warm amber-to-ember hospitality callout band */
+.gradient-golden-hour {
   background-image: linear-gradient(
     135deg,
-    var(--color-gold) 0%,
-    var(--color-ember) 55%,
-    var(--color-dusk) 100%
+    #FAF6F0 0%,
+    #EFE6DA 52%,
+    rgba(230, 145, 36, 0.24) 100%
   );
 }
 
-.text-gradient-sundown {
-  background-image: linear-gradient(
-    100deg,
-    var(--color-gold-lt) 0%,
-    var(--color-gold) 40%,
-    var(--color-terra) 100%
-  );
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-}
-
-/* Hero glow — radial sun rising from the bottom of a section. */
-.hero-glow {
-  background:
-    radial-gradient(120% 90% at 50% 120%, rgba(235, 164, 59, 0.3), transparent 55%),
-    radial-gradient(90% 70% at 80% -10%, rgba(78, 47, 82, 0.55), transparent 60%),
-    linear-gradient(180deg, #120f0e 0%, #1a1614 60%, #241e1b 100%);
-}
-
-/* Dotted price leaders on menu rows (matches the printed menu). */
+/* Dotted price leaders on menu rows */
 .dots {
   flex: 1;
-  border-bottom: 1px dotted rgba(245, 236, 221, 0.25);
+  border-bottom: 1px dotted rgba(74, 28, 14, 0.24);
   transform: translateY(-4px);
   min-width: 1.5rem;
 }
 
-/* Respect reduced motion. */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+/* Native <dialog> modal scroll containment (no body overflow lock layout shifts) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(35, 20, 14, 0.62);
+  backdrop-filter: blur(4px);
+}
+
+/* Horizontal chip/tab scroll fade affordances (with @property registration & IO fallback) */
+@property --fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.scroll-fade-x {
+  overflow-x: auto;
+  --fade-size: 2.25rem;
+  --fade-dir: right;
+  --fade-start-pos: 0;
+  --fade-end-pos: 100%;
+  scroll-padding-inline: var(--fade-size);
+  mask:
+    linear-gradient(black, black) no-clip subtract,
+    linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+    linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+  transition: --fade-start 0.2s, --fade-end 0.2s;
+}
+
+@supports (animation-timeline: scroll()) {
+  .scroll-fade-x {
+    animation: sd-reveal-fade-start linear both, sd-hide-fade-end linear both;
+    animation-timeline: scroll(self inline);
+    animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
   }
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+}
+
+.scroll-fade-x.more-start {
+  --fade-start: var(--fade-size);
+}
+
+.scroll-fade-x.more-end {
+  --fade-end: var(--fade-size);
+}
+
+.scroll-fade-x:dir(rtl) {
+  --fade-dir: left;
+  --fade-start-pos: 100%;
+  --fade-end-pos: 0;
+}
+
+@keyframes sd-reveal-fade-start {
+  to {
+    --fade-start: var(--fade-size);
+  }
+}
+
+@keyframes sd-hide-fade-end {
+  from {
+    --fade-end: var(--fade-size);
   }
 }

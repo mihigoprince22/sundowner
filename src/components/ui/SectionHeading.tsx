@@ -1,45 +1,46 @@
 import type { ReactNode } from "react";
 
 /**
- * Eyebrow + display heading + optional lede, in brand style.
- * `tone="cream"` for use on light (cream) surfaces.
+ * Editorial Eyebrow + Libre Baskerville Display Heading + Plus Jakarta Sans Lede.
+ * `tone="light"` (default) for Sunlit Ivory (#FAF6F0) and Patio Sand (#EFE6DA) surfaces;
+ * `tone="dark"` (or legacy `"night"` when used on dark roast) for After-Dark (#23140E) bands.
  */
 export function SectionHeading({
   eyebrow,
   title,
   lede,
-  tone = "night",
+  tone = "light",
   className = "",
 }: {
   eyebrow?: string;
   title: ReactNode;
   lede?: ReactNode;
-  tone?: "night" | "cream";
+  tone?: "light" | "dark" | "cream" | "night";
   className?: string;
 }) {
-  const onNight = tone === "night";
+  const isDark = tone === "dark";
   return (
     <div className={className}>
       {eyebrow && (
         <p
-          className={`text-xs font-bold uppercase tracking-[0.28em] ${
-            onNight ? "text-gold" : "text-ember"
+          className={`text-xs font-semibold uppercase tracking-[0.16em] ${
+            isDark ? "text-amber" : "text-ember"
           }`}
         >
           {eyebrow}
         </p>
       )}
       <h2
-        className={`mt-3 font-display text-3xl font-semibold leading-[1.05] tracking-tight sm:text-4xl md:text-5xl ${
-          onNight ? "text-cream" : "text-night"
+        className={`mt-3 font-display text-3xl font-bold leading-[1.12] tracking-[-0.02em] [text-wrap:balance] sm:text-4xl md:text-[2.75rem] ${
+          isDark ? "text-ivory" : "text-espresso"
         }`}
       >
         {title}
       </h2>
       {lede && (
         <p
-          className={`mt-5 max-w-[62ch] text-lg leading-relaxed ${
-            onNight ? "text-cream-2/90" : "text-night/75"
+          className={`mt-4 max-w-[62ch] text-base leading-[1.55] [text-wrap:pretty] sm:text-lg ${
+            isDark ? "text-ivory/80" : "text-muted"
           }`}
         >
           {lede}

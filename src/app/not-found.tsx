@@ -2,21 +2,23 @@ import { Button } from "@/components/ui/Button";
 
 export default function NotFound() {
   return (
-    <div className="hero-glow flex min-h-[70svh] flex-col items-center justify-center px-5 text-center">
-      <p className="text-xs font-bold uppercase tracking-[0.3em] text-gold">404</p>
-      <h1 className="mt-3 font-display text-4xl font-semibold sm:text-5xl">
-        This table doesn&apos;t exist.
-      </h1>
-      <p className="mt-4 max-w-[40ch] text-cream-2/85">
-        The page you&apos;re after isn&apos;t here — but the grill is going and the
-        menu&apos;s this way.
+    <div className="header-sunlit flex min-h-[70svh] flex-col items-center justify-center px-5 text-center">
+      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ember">
+        404 · Page Not Found
       </p>
-      <div className="mt-8 flex gap-3">
+      <h1 className="mt-3 font-display text-4xl font-bold tracking-[-0.02em] text-espresso sm:text-5xl">
+        This table isn&apos;t set yet.
+      </h1>
+      <p className="mt-4 max-w-[44ch] text-base leading-[1.55] text-muted">
+        The page you&apos;re looking for isn&apos;t here — but the Kimihurura
+        grill is warm and the full menu is right next door.
+      </p>
+      <div className="mt-8 flex flex-wrap justify-center gap-3">
         <Button href="/" variant="outline">
-          Back home
+          Back Home
         </Button>
-        <Button href="/menu" variant="gold">
-          See the menu
+        <Button href="/menu" variant="amber">
+          Explore Menu
         </Button>
       </div>
     </div>

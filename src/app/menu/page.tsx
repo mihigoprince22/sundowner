@@ -1,30 +1,36 @@
 import type { Metadata } from "next";
+import { HomePreOrderButton } from "@/components/HomePreOrderButton";
 import { JsonLd, menuJsonLd } from "@/components/JsonLd";
 import { MenuBrowser } from "@/components/MenuBrowser";
+import { VenueSwitcher } from "@/components/VenueContext";
 import { getMenu } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Menu — Nyama Choma, Grill, Bar",
+  title: "Menu — 9,000 RWF Buffet, Nyama Choma & Bar",
   description:
-    "The full Sundowner menu: legendary nyama choma and grill specialties, pizzas, brochettes, cocktails, beers and more. Prices in RWF. Kimihurura, Kigali.",
+    "Explore Sundowner's verified menu across Kimihurura & BK Arena: daily 9,000 RWF Rwandan lunch buffet, wood-roasted Nyama Choma, soups, brochettes, pizzas, Stinger cocktails, and cold beers. Prices in RWF.",
   alternates: { canonical: "/menu" },
 };
 
 export default async function MenuPage() {
   const menu = await getMenu();
   return (
-    <div className="px-5 pb-24">
-      <header className="hero-glow -mx-5 border-b border-line px-5 pb-10 pt-16 text-center">
-        <p className="text-xs font-bold uppercase tracking-[0.3em] text-gold">
-          Food &amp; Drinks · Prices in RWF
+    <div className="bg-ivory px-5 pb-20">
+      <header className="header-sunlit -mx-5 border-b border-border-warm px-5 pb-12 pt-14 text-center sm:pt-16">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ember">
+          Food &amp; Bar · Verified Prices in RWF
         </p>
-        <h1 className="mt-3 font-display text-5xl font-semibold tracking-tight sm:text-6xl">
-          The <em className="italic text-gold-lt">Menu</em>
+        <h1 className="mt-3 font-display text-4xl font-bold tracking-[-0.02em] text-espresso sm:text-6xl">
+          The Sundowner <em className="font-normal italic text-ember">Menu</em>
         </h1>
-        <p className="mx-auto mt-4 max-w-[52ch] text-cream-2/85">
-          From the grill that made the name to the last cocktail of the night.
-          Scan, browse, and when you&apos;re ready — wave a waiter or hit WhatsApp.
+        <p className="mx-auto mt-4 max-w-[56ch] text-base leading-[1.55] text-muted">
+          From our 9,000 RWF daily Rwandan lunch buffet and Kenyan-style
+          wood-roasted Nyama Choma to fresh passion juice and evening cocktails.
         </p>
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <VenueSwitcher size="sm" />
+          <HomePreOrderButton />
+        </div>
       </header>
 
       <MenuBrowser menu={menu} />

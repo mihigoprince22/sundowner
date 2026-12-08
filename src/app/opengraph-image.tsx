@@ -1,10 +1,11 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Sundowner — Bar & Grill, Kimihurura, Kigali. Fire. Flavour. After dark.";
+export const alt =
+  "Sundowner — Restaurant (Kimihurura) & Sports Cafe (BK Arena), Kigali. Where Good Friends Meet.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-/** Branded Open Graph card: night sky, rising sun glow, wordmark. */
+/** Branded Open Graph card on Warm Sunlit Ivory (#FAF6F0) with #E69124 sunburst & #4A1C0E wordmark. */
 export default function OpengraphImage() {
   return new ImageResponse(
     (
@@ -17,36 +18,54 @@ export default function OpengraphImage() {
           alignItems: "center",
           justifyContent: "center",
           background:
-            "radial-gradient(120% 90% at 50% 130%, rgba(235,164,59,.45), transparent 60%), linear-gradient(180deg,#120F0E 0%, #1A1614 60%, #241E1B 100%)",
-          color: "#F5ECDD",
-          fontFamily: "serif",
+            "radial-gradient(85% 75% at 50% 0%, rgba(230,145,36,0.20), transparent 68%), linear-gradient(180deg, #FAF6F0 0%, #EFE6DA 100%)",
+          color: "#4A1C0E",
+          fontFamily: "Georgia, serif",
+          border: "18px solid #EFE6DA",
         }}
       >
         <div
           style={{
-            fontSize: 28,
-            letterSpacing: 12,
+            fontSize: 24,
+            letterSpacing: 8,
             textTransform: "uppercase",
-            color: "#EBA43B",
+            color: "#C85A17",
             fontWeight: 700,
+            fontFamily: "sans-serif",
           }}
         >
-          Bar &amp; Grill · Kimihurura, Kigali
+          Kimihurura Flagship · BK Arena Sports Cafe · Kigali
         </div>
-        <div style={{ display: "flex", fontSize: 160, fontWeight: 600, marginTop: 20 }}>
-          <span>Sun</span>
-          <span style={{ fontStyle: "italic", color: "#F4C46A" }}>downer</span>
-        </div>
+
         <div
           style={{
-            fontSize: 32,
-            letterSpacing: 18,
-            textTransform: "uppercase",
-            marginTop: 26,
-            color: "#EFE3D0",
+            display: "flex",
+            alignItems: "baseline",
+            fontSize: 152,
+            fontWeight: 700,
+            marginTop: 18,
+            color: "#4A1C0E",
+            letterSpacing: -3,
           }}
         >
-          Fire · Flavour · After Dark
+          <span style={{ color: "#E69124", marginRight: 16, fontSize: 120 }}>
+            ☀
+          </span>
+          <span>sundowner</span>
+        </div>
+
+        <div
+          style={{
+            fontSize: 28,
+            letterSpacing: 10,
+            textTransform: "uppercase",
+            marginTop: 22,
+            color: "#6E4F43",
+            fontFamily: "sans-serif",
+            fontWeight: 600,
+          }}
+        >
+          Where Good Friends Meet · After Dark | Bar &amp; Grill
         </div>
       </div>
     ),

@@ -1,8 +1,8 @@
 "use client";
 
 import Script from "next/script";
-import { useEffect, useState } from "react";
-import { getConsent } from "./CookieConsent";
+import { useSyncExternalStore } from "react";
+import { getConsent, subscribeConsent } from "./CookieConsent";
 
 /**
  * GA4 analytics hook. Loads only when NEXT_PUBLIC_GA_ID is set AND the
@@ -10,16 +10,11 @@ import { getConsent } from "./CookieConsent";
  */
 export function Analytics() {
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
-  const [consented, setConsented] = useState(false);
-
-  useEffect(() => {
-    setConsented(getConsent() === "accepted");
-    const onConsent = (e: Event) => {
-      setConsented((e as CustomEvent).detail === "accepted");
-    };
-    window.addEventListener("sundowner-consent", onConsent);
-    return () => window.removeEventListener("sundowner-consent", onConsent);
-  }, []);
+  const consented = useSyncExternalStore(
+    subscribeConsent,
+    () => getConsent() === "accepted",
+    () => false,
+  );
 
   if (!gaId || !consented) return null;
 

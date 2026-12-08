@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { GalleryGridClient } from "@/components/GalleryGridClient";
 import { getGalleryImages } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Gallery",
+  title: "Gallery — Kimihurura Patio, Nyama Choma & BK Arena",
   description:
-    "The fire, the flavour, the crowd — scenes from Sundowner Bar & Grill in Kimihurura, Kigali.",
+    "Visual gallery across Sundowner Restaurant in Kimihurura and Sundowner Sports Cafe at BK Arena — garden patio dining, wood-roasted Nyama Choma, daily buffet, and weekend DJ nights.",
   alternates: { canonical: "/gallery" },
 };
 
@@ -13,39 +13,22 @@ export default async function GalleryPage() {
   const images = await getGalleryImages();
 
   return (
-    <div className="pb-24">
-      <header className="hero-glow border-b border-line px-5 pb-14 pt-16 text-center">
-        <p className="text-xs font-bold uppercase tracking-[0.3em] text-gold">
-          Gallery
+    <div className="bg-ivory pb-20">
+      <header className="header-sunlit border-b border-border-warm px-5 pb-14 pt-14 text-center sm:pt-16">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ember">
+          Editorial Media Suite
         </p>
-        <h1 className="mt-3 font-display text-5xl font-semibold tracking-tight sm:text-6xl">
-          Real crowd, real <em className="italic text-gold-lt">joy</em>
+        <h1 className="mt-3 font-display text-4xl font-bold tracking-[-0.02em] text-espresso sm:text-6xl">
+          Two venues, one <em className="font-normal italic text-ember">spirit</em>
         </h1>
-        <p className="mx-auto mt-4 max-w-[52ch] text-cream-2/85">
-          Placeholder frames for now — the real shots (steam off the grill, full
-          tables, golden hour) are on the way.
+        <p className="mx-auto mt-4 max-w-[56ch] text-base leading-[1.55] text-muted">
+          Curated shot-intention frames across our Kimihurura garden grill and
+          BK Arena concourse cafe — ready for official client photography drop-in.
         </p>
       </header>
 
-      <div className="mx-auto max-w-6xl px-5 py-16">
-        <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
-          {images.map((img) => (
-            <li key={img.id} className="group relative overflow-hidden rounded-2xl">
-              <div className="relative aspect-square">
-                <Image
-                  src={img.url}
-                  alt={img.alt}
-                  fill
-                  sizes="(max-width: 640px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-                />
-              </div>
-              <span className="absolute bottom-2 left-2 rounded-full bg-night/80 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-cream backdrop-blur">
-                {img.category}
-              </span>
-            </li>
-          ))}
-        </ul>
+      <div className="mx-auto max-w-6xl px-5 py-14">
+        <GalleryGridClient images={images} />
       </div>
     </div>
   );

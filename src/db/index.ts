@@ -9,7 +9,6 @@ import * as schema from "./schema";
  * app degrades gracefully to Phase 1 static data (see src/lib/data.ts).
  */
 declare global {
-  // eslint-disable-next-line no-var
   var __sundownerSql: ReturnType<typeof postgres> | undefined;
 }
 

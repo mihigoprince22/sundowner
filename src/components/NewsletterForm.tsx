@@ -8,8 +8,7 @@ type Status = "idle" | "submitting" | "success" | "error";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /**
- * Footer newsletter capture. Phase 1: posts to /api/newsletter (stub that
- * validates + logs). Phase 2: same endpoint writes to Supabase `subscribers`.
+ * Dark-roast footer newsletter signup form.
  */
 export function NewsletterForm() {
   const [email, setEmail] = useState("");
@@ -52,7 +51,7 @@ export function NewsletterForm() {
 
   if (status === "success") {
     return (
-      <p role="status" className="font-display text-lg italic text-gold-lt">
+      <p role="status" className="font-display text-lg italic text-amber">
         {message}
       </p>
     );
@@ -73,28 +72,28 @@ export function NewsletterForm() {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder={en.newsletter.emailPlaceholder}
-          className="min-h-12 flex-1 rounded-full border border-line bg-night px-5 text-cream placeholder:text-smoke focus:border-gold"
+          className="min-h-12 flex-1 rounded-full border border-ivory/25 bg-[#2E1B13] px-5 text-sm text-ivory placeholder:text-ivory/50 focus:border-amber"
         />
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="min-h-12 rounded-full bg-ember px-7 font-semibold text-cream transition-colors hover:bg-terra disabled:opacity-50"
+          className="min-h-12 cursor-pointer rounded-full bg-amber px-7 text-xs font-semibold uppercase tracking-[0.16em] text-after-dark transition-colors hover:bg-ember hover:text-ivory disabled:opacity-50"
         >
           {status === "submitting" ? "…" : en.newsletter.submit}
         </button>
       </div>
-      <label className="mt-3 flex cursor-pointer items-start gap-2.5 text-sm text-smoke">
+      <label className="mt-3 flex cursor-pointer items-start gap-2.5 text-xs leading-[1.55] text-ivory/75">
         <input
           type="checkbox"
           checked={consent}
           onChange={(e) => setConsent(e.target.checked)}
-          className="mt-0.5 h-4 w-4 accent-gold"
+          className="mt-0.5 h-4 w-4 accent-amber"
         />
         {en.newsletter.consent}
       </label>
       {status === "error" && message && (
-        <p role="alert" className="mt-2 text-sm font-semibold text-terra">
-          {message}
+        <p role="alert" className="mt-2 text-xs font-semibold text-amber">
+          ⚠ {message}
         </p>
       )}
     </form>

@@ -1,19 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Placeholder image: Live Music">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Client Photography Slot — Way Back When Saturdays — R&amp;B &amp; Classics">
   <defs>
-    <linearGradient id="bg-live-music" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4E2F52"/>
-      <stop offset="1" stop-color="#120F0E"/>
-    </linearGradient>
-    <radialGradient id="sun-live-music" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#EBA43B"/>
-      <stop offset="0.6" stop-color="#C1440E"/>
-      <stop offset="1" stop-color="#C1440E" stop-opacity="0"/>
+    <radialGradient id="aura" cx="0.82" cy="0.18" r="0.65">
+      <stop offset="0" stop-color="#E69124" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#EFE6DA" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="800" height="450" fill="url(#bg-live-music)"/>
-  <circle cx="400" cy="351" r="144" fill="url(#sun-live-music)" opacity="0.85"/>
-  <line x1="144" y1="369" x2="656" y2="369" stroke="#F5ECDD" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
-  <line x1="224.00000000000003" y1="396" x2="576" y2="396" stroke="#F5ECDD" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
-  <text x="400" y="72" text-anchor="middle" fill="#F5ECDD" font-family="Georgia, serif" font-size="25" font-style="italic" opacity="0.9">Live Music</text>
-  <text x="400" y="99" text-anchor="middle" fill="#8B8177" font-family="Arial, sans-serif" font-size="14" letter-spacing="3" opacity="0.9">REAL PHOTO COMING SOON</text>
+  <rect width="1200" height="675" fill="#EFE6DA"/>
+  <rect width="1200" height="675" fill="url(#aura)"/>
+  <rect x="24" y="24" width="1152" height="627" rx="20" fill="none" stroke="#E2D5C5" stroke-width="2"/>
+  <g transform="translate(507.0, 242.5) scale(0.6)" fill="#E69124" opacity="0.28">
+      <path d="M7.2 155.4L7.6 173.6L10 188.8L14 203.6L18.2 213.8L95.6 178.6L99.6 176.2L97.4 163L95.2 162L8.4 154.8Z" />
+      <path d="M20.4 97L15.6 108.6L10 128.6L9.2 133L9.8 135.8L98.8 143L99.4 142.4L101 136.6L103.8 130.4L103 128.8L31 80L30 79.8Z" />
+      <path d="M87.8 25.6L71.4 35.6L58.8 45.6L46.8 57.2L42 63L42 64L115.6 113.6L125.6 105.4L126.6 103.8L88.6 25.6Z" />
+      <path d="M166.6 6.8L150.6 6.8L137.4 8.4L114.2 14L106.8 17.2L145 96.2L159.8 93.2L166.6 14.8Z" />
+      <path d="M187.2 8.4L186 13.8L179.6 95L193.4 100L244.2 28.6L230.8 21.2L217.2 15.6L198 10Z" />
+      <path d="M262 40.4L260.6 40L210 110.2L210.4 112.2L219.2 122.2L292.4 89L300.2 84.8L293 73L281.8 58.8L270.2 47.2Z" />
+  </g>
+  <text x="64" y="84" fill="#C85A17" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="3.2">EVERY SATURDAY · DJ KAGZ</text>
+  <text x="64" y="571" fill="#6E4F43" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" letter-spacing="2.8">CLIENT PHOTOGRAPHY SLOT</text>
+  <text x="64" y="611" fill="#4A1C0E" font-family="Georgia, serif" font-size="30" font-weight="700">Way Back When Saturdays — R&amp;B &amp; Classics</text>
 </svg>

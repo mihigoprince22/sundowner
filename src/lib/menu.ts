@@ -1,37 +1,14 @@
-import menuData from "@/data/menu.json";
+import {
+  verifiedMenu,
+  type Menu,
+  type MenuCategory,
+  type MenuItem,
+  type MenuVariant,
+} from "@/data/menu";
 
-export type MenuVariant = {
-  label: string;
-  priceRwf: number | null;
-};
+export type { Menu, MenuCategory, MenuItem, MenuVariant };
 
-export type MenuItem = {
-  id: string;
-  name: string;
-  description: string | null;
-  /** null = price unknown (obscured in the printed menu) — shown as "ask". */
-  priceRwf: number | null;
-  variants?: MenuVariant[];
-  tags: string[];
-  isAvailable: boolean;
-};
-
-export type MenuCategory = {
-  id: string;
-  name: string;
-  section: "food" | "drinks";
-  caption: string | null;
-  variantLabels?: string[];
-  items: MenuItem[];
-};
-
-export type Menu = {
-  currency: string;
-  sourceNote: string;
-  categories: MenuCategory[];
-};
-
-export const menu = menuData as Menu;
+export const menu: Menu = verifiedMenu;
 
 export const foodCategories = menu.categories.filter((c) => c.section === "food");
 export const drinkCategories = menu.categories.filter((c) => c.section === "drinks");

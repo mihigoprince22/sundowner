@@ -2,116 +2,187 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { SundownerKineticLogo } from "@/components/SundownerKineticLogo";
+import { usePreOrder } from "@/components/PreOrderModal";
 import { Button } from "@/components/ui/Button";
-import { SunMark, Wordmark } from "@/components/ui/SunMark";
+import { VenueSwitcher, useVenue } from "@/components/VenueContext";
 import { en } from "@/lib/i18n/en";
 
 const links = [
   { href: "/menu", label: en.nav.menu },
+  { href: "/#venues", label: en.nav.venues },
   { href: "/events", label: en.nav.events },
+  { href: "/events#catering", label: en.nav.catering },
   { href: "/gallery", label: en.nav.gallery },
   { href: "/about", label: en.nav.about },
   { href: "/contact", label: en.nav.contact },
 ];
 
 export function Header() {
-  const [open, setOpen] = useState(false);
   const pathname = usePathname();
-
-  // Close the mobile menu on navigation.
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+  const [openedForPath, setOpenedForPath] = useState<string | null>(null);
+  const open = openedForPath === pathname;
+  const setOpen = (next: boolean | ((prev: boolean) => boolean)) => {
+    const resolved = typeof next === "function" ? next(open) : next;
+    setOpenedForPath(resolved ? pathname : null);
+  };
+  const { venue } = useVenue();
+  const { openPreOrder, totalCount } = usePreOrder();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-night/90 backdrop-blur supports-[backdrop-filter]:bg-night/75">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5">
+    <header className="sticky top-0 z-40 border-b border-border-warm bg-ivory/95 backdrop-blur supports-[backdrop-filter]:bg-ivory/88">
+      <div className="mx-auto flex min-h-[4.5rem] max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
         <Link
           href="/"
-          className="flex items-center gap-2.5"
-          aria-label="Sundowner — home"
+          className="flex shrink-0 items-center py-1"
+          aria-label={`${venue.name} — home`}
         >
-          <SunMark className="h-8 w-8" />
-          <Wordmark className="text-2xl" />
+          <SundownerKineticLogo
+            variant={venue.logoVariant}
+            theme="light"
+            animateOnMount={false}
+            replayOnHover
+            className="h-10 md:h-12"
+          />
         </Link>
 
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Main">
-          {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              aria-current={pathname === l.href ? "page" : undefined}
-              className={`text-sm font-semibold transition-colors hover:text-gold-lt ${
-                pathname === l.href ? "text-gold-lt" : "text-cream-2"
-              }`}
-            >
-              {l.label}
-            </Link>
-          ))}
+        <nav
+          className="hidden items-center gap-5 xl:flex"
+          aria-label="Main navigation"
+        >
+          {links.map((l) => {
+            const isActive = pathname === l.href;
+            return (
+              <Link
+                key={l.href}
+                href={l.href}
+                aria-current={isActive ? "page" : undefined}
+                className={`whitespace-nowrap text-[0.72rem] font-semibold uppercase tracking-[0.16em] transition-colors hover:text-ember ${
+                  isActive
+                    ? "text-ember underline decoration-amber decoration-2 underline-offset-8"
+                    : "text-espresso"
+                }`}
+              >
+                {l.label}
+              </Link>
+            );
+          })}
         </nav>
 
-        <div className="hidden items-center gap-2 lg:flex">
-          <Button href="/menu" variant="outline" size="md">
-            {en.cta.order}
+        <div className="hidden items-center gap-2.5 lg:flex">
+          <VenueSwitcher size="sm" className="hidden 2xl:inline-flex" />
+          <Button
+            type="button"
+            variant="outline"
+            size="md"
+            onClick={() => openPreOrder()}
+          >
+            <span>{en.cta.order}</span>
+            {totalCount > 0 && (
+              <span className="inline-flex min-w-5 items-center justify-center rounded-full bg-amber px-1.5 py-0.5 text-[0.65rem] font-bold text-after-dark">
+                {totalCount}
+              </span>
+            )}
           </Button>
-          <Button href="/reservations" variant="gold" size="md">
+          <Button href="/reservations" variant="amber" size="md">
             {en.cta.reserve}
           </Button>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          aria-expanded={open}
-          aria-controls="mobile-nav"
-          aria-label={open ? "Close menu" : "Open menu"}
-          className="flex h-11 w-11 items-center justify-center rounded-lg text-cream lg:hidden"
-        >
-          <svg
-            className="h-6 w-6"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            aria-hidden="true"
+        <div className="flex items-center gap-2 lg:hidden">
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={() => openPreOrder()}
           >
-            {open ? (
-              <path d="M6 6l12 12M18 6L6 18" />
-            ) : (
-              <path d="M4 7h16M4 12h16M4 17h16" />
+            <span>{en.cta.order}</span>
+            {totalCount > 0 && (
+              <span className="inline-flex min-w-4 items-center justify-center rounded-full bg-amber px-1 text-[0.6rem] font-bold text-after-dark">
+                {totalCount}
+              </span>
             )}
-          </svg>
-        </button>
+          </Button>
+
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            aria-label={open ? "Close menu" : "Open menu"}
+            className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-xl border border-border-warm bg-sand/60 text-espresso hover:border-amber"
+          >
+            <svg
+              className="h-6 w-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              aria-hidden="true"
+            >
+              {open ? (
+                <path d="M6 6l12 12M18 6L6 18" />
+              ) : (
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              )}
+            </svg>
+          </button>
+        </div>
       </div>
 
       {open && (
         <nav
           id="mobile-nav"
-          aria-label="Main"
-          className="border-t border-line bg-night px-5 pb-6 pt-2 lg:hidden"
+          aria-label="Mobile navigation"
+          className="border-t border-border-warm bg-ivory px-5 pb-6 pt-4 shadow-lg lg:hidden"
         >
-          <ul className="flex flex-col">
-            {links.map((l) => (
-              <li key={l.href}>
-                <Link
-                  href={l.href}
-                  aria-current={pathname === l.href ? "page" : undefined}
-                  className={`block border-b border-line py-3.5 text-base font-semibold ${
-                    pathname === l.href ? "text-gold-lt" : "text-cream"
-                  }`}
-                >
-                  {l.label}
-                </Link>
-              </li>
-            ))}
+          <div className="mb-3">
+            <p className="mb-2 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-muted">
+              Active Venue
+            </p>
+            <VenueSwitcher size="sm" />
+          </div>
+
+          <ul className="flex flex-col divide-y divide-border-warm">
+            {links.map((l) => {
+              const isActive = pathname === l.href;
+              return (
+                <li key={l.href}>
+                  <Link
+                    href={l.href}
+                    onClick={() => setOpen(false)}
+                    aria-current={isActive ? "page" : undefined}
+                    className={`block py-3 text-xs font-semibold uppercase tracking-[0.16em] ${
+                      isActive ? "text-ember" : "text-espresso"
+                    }`}
+                  >
+                    {l.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
+
           <div className="mt-5 flex gap-3">
-            <Button href="/menu" variant="outline" className="flex-1">
+            <Button
+              type="button"
+              variant="outline"
+              className="flex-1"
+              onClick={() => {
+                setOpen(false);
+                openPreOrder();
+              }}
+            >
               {en.cta.order}
             </Button>
-            <Button href="/reservations" variant="gold" className="flex-1">
+            <Button
+              href="/reservations"
+              variant="amber"
+              className="flex-1"
+              onClick={() => setOpen(false)}
+            >
               {en.cta.reserve}
             </Button>
           </div>
