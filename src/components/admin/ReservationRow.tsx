@@ -64,7 +64,7 @@ export function ReservationRow(props: Props) {
           <button
             onClick={() => update("confirmed")}
             disabled={pending}
-            className="rounded-full bg-gold px-3 py-1.5 text-xs font-semibold text-night hover:bg-gold-lt disabled:opacity-50"
+            className="rounded-full bg-amber px-3 py-1.5 text-xs font-semibold text-after-dark hover:bg-ember hover:text-ivory disabled:opacity-50"
           >
             Confirm
           </button>

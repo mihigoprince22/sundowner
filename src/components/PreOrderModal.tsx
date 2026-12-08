@@ -122,10 +122,11 @@ const FEATURED_PREORDER_ITEMS: ReadonlyArray<PreOrderCatalogItem> = [
     priceRwf: 5000,
   },
   {
-    id: "stinger-cocktail",
-    name: "Stinger Cocktail",
+    id: "sundowner-spiced",
+    name: "Sundowner Spiced Cocktail",
     category: "Drinks",
-    priceRwf: 10000,
+    priceRwf: 12000,
+    note: "House signature with passion & ginger",
   },
 ];
 

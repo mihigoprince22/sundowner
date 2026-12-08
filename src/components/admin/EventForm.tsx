@@ -62,7 +62,7 @@ export function EventForm({ event, onDone }: { event?: EventRow; onDone?: () => 
       )}
 
       <div className="sm:col-span-2">
-        <button type="submit" className="min-h-11 rounded-full bg-gold px-6 text-sm font-semibold text-night hover:bg-gold-lt">
+        <button type="submit" className="min-h-11 rounded-full bg-amber px-6 text-sm font-semibold text-after-dark hover:bg-ember hover:text-ivory">
           {event ? "Save changes" : "Add event"}
         </button>
       </div>

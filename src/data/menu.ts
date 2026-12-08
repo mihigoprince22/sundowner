@@ -76,8 +76,7 @@ export const verifiedMenu: Menu = {
       section: "food",
       caption: "Rotating chef plates & arena event-week features.",
       items: [
-        {"id": "asian-fusion-beef-sizzling", "name": "Asian Fusion Beef Sizzling", "description": "Wok-seared marinated beef strips on a cast-iron sizzling platter with ginger-soy glaze, crisp vegetables & fragrant rice.", "priceRwf": 12000, "tags": ["signature"], "venue": "both", "isAvailable": true},
-        {"id": "sunday-garden-family-roast", "name": "Sunday Patio Goat & Plantain Feast", "description": "Chef's weekend patio roast paired with fried plantains (imizuzu), special sukuma wiki & house salsa.", "priceRwf": 25000, "tags": [], "venue": "kimihurura", "isAvailable": true},
+        {"id": "asian-fusion-beef-sizzling", "name": "Asian Fusion Beef Sizzling", "description": "Weekly special: marinated beef strips on a hot sizzling platter.", "priceRwf": null, "tags": ["signature"], "venue": "both", "isAvailable": true},
       ],
     },
     {
@@ -118,7 +117,6 @@ export const verifiedMenu: Menu = {
         {"id": "meatball-chips", "name": "Meatball served with Chips", "description": null, "priceRwf": 6000, "tags": [], "isAvailable": true, "venue": "both"},
         {"id": "fish-finger-chips", "name": "Fish Finger & Chips", "description": null, "priceRwf": 9000, "tags": [], "isAvailable": true, "venue": "both"},
         {"id": "fried-sambazi", "name": "Fried Sambazi", "description": null, "priceRwf": 5000, "tags": [], "isAvailable": true, "venue": "both"},
-        {"id": "arena-concourse-combo", "name": "Match-Day Wings & Brochette Basket", "description": "Quick-service wings, goat brochette skewers & seasoned chips built for live sports & arena nights.", "priceRwf": 12000, "tags": ["signature"], "venue": "bk-arena", "isAvailable": true},
       ],
     },
     {
@@ -197,8 +195,8 @@ export const verifiedMenu: Menu = {
         {"id": "tomato-sauce", "name": "Tomato Sauce", "description": null, "priceRwf": 2000, "tags": ["veg"], "isAvailable": true, "venue": "both"},
         {"id": "mushroom-sauce", "name": "Mushroom Sauce", "description": null, "priceRwf": 3000, "tags": ["veg"], "isAvailable": true, "venue": "both"},
         {"id": "plantain-imizuzu", "name": "Fried Plantains / Imizuzu", "description": null, "priceRwf": 4000, "tags": ["veg"], "isAvailable": true, "venue": "both"},
-        {"id": "matoke-side", "name": "Steamed / Simmered Matoke", "description": null, "priceRwf": 3000, "tags": ["veg"], "venue": "both", "isAvailable": true},
-        {"id": "house-pilipili-salsa", "name": "House Pilipili & Kachumbari Salsa", "description": "Fresh tomato-onion salsa & Sundowner's signature fiery chili sauce.", "priceRwf": 1000, "tags": ["veg", "spicy"], "venue": "both", "isAvailable": true},
+        {"id": "matoke-side", "name": "Steamed / Simmered Matoke", "description": null, "priceRwf": null, "tags": ["veg"], "venue": "both", "isAvailable": true},
+        {"id": "house-pilipili-salsa", "name": "House Pilipili & Kachumbari Salsa", "description": "Fresh tomato-onion salsa & Sundowner's house chili sauce.", "priceRwf": null, "tags": ["veg", "spicy"], "venue": "both", "isAvailable": true},
       ],
     },
     {
@@ -424,7 +422,7 @@ export const verifiedMenu: Menu = {
       section: "drinks",
       caption: null,
       items: [
-        {"id": "stinger-cocktail", "name": "Stinger Cocktail", "description": "Sundowner's crisp house signature cocktail — spirit-forward warmth balanced with fresh mint & citrus.", "priceRwf": 10000, "tags": ["signature"], "venue": "both", "isAvailable": true},
+        {"id": "stinger-cocktail", "name": "Stinger Cocktail", "description": "House signature cocktail — ask your server for today's pour.", "priceRwf": null, "tags": ["signature"], "venue": "both", "isAvailable": true},
         {"id": "mojito", "name": "Mojito", "description": "White rum, lemon juice, mint leaves, sugar syrup, crushed ice, soda water.", "priceRwf": 9000, "tags": [], "isAvailable": true, "venue": "both"},
         {"id": "pina-colada", "name": "Piña Colada", "description": "Coconut rum, Cointreau, pineapple juice, coconut milk.", "priceRwf": 10000, "tags": [], "isAvailable": true, "venue": "both"},
         {"id": "long-island", "name": "Long Island Iced Tea", "description": "Vodka, gin, rum, tequila, Cointreau and Coca-Cola.", "priceRwf": 15000, "tags": [], "isAvailable": true, "venue": "both"},

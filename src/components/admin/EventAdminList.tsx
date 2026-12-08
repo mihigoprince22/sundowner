@@ -31,7 +31,7 @@ export function EventAdminList({ events }: { events: EventRow[] }) {
         ) : (
           <button
             onClick={() => setAdding(true)}
-            className="min-h-11 rounded-full bg-gold px-6 text-sm font-semibold text-night hover:bg-gold-lt"
+            className="min-h-11 rounded-full bg-amber px-6 text-sm font-semibold text-after-dark hover:bg-ember hover:text-ivory"
           >
             + Add event
           </button>

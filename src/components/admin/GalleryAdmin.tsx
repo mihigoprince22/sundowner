@@ -56,7 +56,7 @@ export function GalleryAdmin({ images }: { images: GalleryImageRow[] }) {
           <p className="text-sm font-semibold text-gold-lt sm:col-span-2">Uploaded.</p>
         )}
         <div className="sm:col-span-2">
-          <button type="submit" className="min-h-11 rounded-full bg-gold px-6 text-sm font-semibold text-night hover:bg-gold-lt">
+          <button type="submit" className="min-h-11 rounded-full bg-amber px-6 text-sm font-semibold text-after-dark hover:bg-ember hover:text-ivory">
             Upload image
           </button>
         </div>

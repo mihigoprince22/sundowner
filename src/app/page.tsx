@@ -136,7 +136,7 @@ export default async function HomePage() {
               href="/menu"
               className="text-sm font-semibold uppercase tracking-[0.16em] text-espresso underline decoration-amber decoration-2 underline-offset-4 hover:text-ember"
             >
-              Browse Full 34-Category Menu &amp; Bar List →
+              Browse Full Menu &amp; Bar List →
             </Link>
             <p className="text-xs text-muted">
               Slow-roasted Nyama Choma takes care — pre-order on WhatsApp so
@@ -159,7 +159,7 @@ export default async function HomePage() {
             <p className="mt-4 max-w-[58ch] text-base leading-[1.55] text-muted">
               Licensed full-service Outside Catering across Kigali — corporate
               lunches, embassy &amp; NGO receptions, weddings, birthday tables,
-              live on-site Nyama Choma grill teams,Kimihurura garden buyouts,
+              live on-site Nyama Choma grill teams, Kimihurura garden buyouts,
               and high-volume BK Arena hospitality.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">

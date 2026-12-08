@@ -163,21 +163,12 @@
         {
           "id": "asian-fusion-beef-sizzling",
           "name": "Asian Fusion Beef Sizzling",
-          "description": "Wok-seared marinated beef strips on a cast-iron sizzling platter with ginger-soy glaze, crisp vegetables & fragrant rice.",
-          "priceRwf": 12000,
+          "description": "Weekly special: marinated beef strips on a hot sizzling platter.",
+          "priceRwf": null,
           "tags": [
             "signature"
           ],
           "venue": "both",
-          "isAvailable": true
-        },
-        {
-          "id": "sunday-garden-family-roast",
-          "name": "Sunday Patio Goat & Plantain Feast",
-          "description": "Chef's weekend patio roast paired with fried plantains (imizuzu), special sukuma wiki & house salsa.",
-          "priceRwf": 25000,
-          "tags": [],
-          "venue": "kimihurura",
           "isAvailable": true
         }
       ]
@@ -346,17 +337,6 @@
           "tags": [],
           "isAvailable": true,
           "venue": "both"
-        },
-        {
-          "id": "arena-concourse-combo",
-          "name": "Match-Day Wings & Brochette Basket",
-          "description": "Quick-service wings, goat brochette skewers & seasoned chips built for live sports & arena nights.",
-          "priceRwf": 12000,
-          "tags": [
-            "signature"
-          ],
-          "venue": "bk-arena",
-          "isAvailable": true
         }
       ]
     },
@@ -860,7 +840,7 @@
           "id": "matoke-side",
           "name": "Steamed / Simmered Matoke",
           "description": null,
-          "priceRwf": 3000,
+          "priceRwf": null,
           "tags": [
             "veg"
           ],
@@ -870,8 +850,8 @@
         {
           "id": "house-pilipili-salsa",
           "name": "House Pilipili & Kachumbari Salsa",
-          "description": "Fresh tomato-onion salsa & Sundowner's signature fiery chili sauce.",
-          "priceRwf": 1000,
+          "description": "Fresh tomato-onion salsa & Sundowner's house chili sauce.",
+          "priceRwf": null,
           "tags": [
             "veg",
             "spicy"
@@ -1968,8 +1948,8 @@
         {
           "id": "stinger-cocktail",
           "name": "Stinger Cocktail",
-          "description": "Sundowner's crisp house signature cocktail — spirit-forward warmth balanced with fresh mint & citrus.",
-          "priceRwf": 10000,
+          "description": "House signature cocktail — ask your server for today's pour.",
+          "priceRwf": null,
           "tags": [
             "signature"
           ],

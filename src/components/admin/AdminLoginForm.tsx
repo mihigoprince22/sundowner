@@ -77,7 +77,7 @@ export function AdminLoginForm() {
       <button
         type="submit"
         disabled={loading}
-        className="mt-6 min-h-11 w-full rounded-full bg-gold px-5 font-semibold text-night transition-colors hover:bg-gold-lt disabled:opacity-50"
+        className="mt-6 min-h-11 w-full rounded-full bg-amber px-5 font-semibold text-after-dark transition-colors hover:bg-ember hover:text-ivory disabled:opacity-50"
       >
         {loading ? "Signing in…" : "Sign in"}
       </button>

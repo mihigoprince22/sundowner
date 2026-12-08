@@ -25,7 +25,7 @@ const events = [
   {
     title: "Daily Rwandan Lunch Buffet — 9,000 RWF",
     datetime: null,
-    schedule: "Every Day · 12:00 PM – 3:30 PM",
+    schedule: "Every Day · From Midday",
     description:
       "Kigali's beloved midday spread: traditional Rwandan & East African dishes, stews, plantains, greens, salads, and vegetarian-friendly options. Outside Catering also available.",
     image_url: "/images/events/lunch-buffet.svg",
@@ -45,7 +45,7 @@ const events = [
   {
     title: "Way Back When Saturdays with DJ Kagz",
     datetime: null,
-    schedule: "Every Saturday · 8:30 PM – 1:00 AM",
+    schedule: "Every Saturday · 9:00 PM – 1:00 AM",
     description:
       "Timeless R&B, Soul, 90s/2000s throwbacks, and Old School Classics curated by DJ Kagz under the warm lights of the Kimihurura garden.",
     image_url: "/images/events/live-music.svg",

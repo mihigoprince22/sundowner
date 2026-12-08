@@ -53,7 +53,7 @@ export function AdminNav({ email }: { email: string }) {
               aria-current={active ? "page" : undefined}
               className={`rounded-full px-4 py-1.5 text-sm font-semibold transition-colors ${
                 active
-                  ? "bg-gold text-night"
+                  ? "bg-amber text-after-dark"
                   : "border border-line text-cream-2 hover:border-gold hover:text-gold-lt"
               }`}
             >
